@@ -1,0 +1,1681 @@
+#EXTM3U
+#EXTINF:-1 group-title="AR| MBC/ROTANA",##### MBC/ROTANA #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=812535&extension=ts&play_token=LtEIHIXaaC
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1371304.png" group-title="AR| MBC/ROTANA",AR| STC TV HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1371304&extension=ts&play_token=wFC00r8Hgr
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7747.png" group-title="AR| MBC/ROTANA",AR| MBC 1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7747&extension=ts&play_token=hfQrMeBSwH
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7746.png" group-title="AR| MBC/ROTANA",AR| MBC 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7746&extension=ts&play_token=kPKRuwJxqy
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7745.png" group-title="AR| MBC/ROTANA",AR| MBC 3
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7745&extension=ts&play_token=SzHJnTRvAu
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7744.png" group-title="AR| MBC/ROTANA",AR| MBC 4
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7744&extension=ts&play_token=fijhHcR7Lm
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/135184.png" group-title="AR| MOROCCO",AR| MBC 5
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=135184&extension=ts&play_token=9cE75am6Qs
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7743.png" group-title="AR| MBC/ROTANA",AR| MBC ACTION
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7743&extension=ts&play_token=b9WkH6lD8q
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7742.png" group-title="AR| MBC/ROTANA",AR| MBC BOLLYWOOD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7742&extension=ts&play_token=rJIhgj0cuv
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA-PLUS.png" group-title="AR| MBC/ROTANA",AR| MBC DRAMA+ FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=437399&extension=ts&play_token=Ls7ogjbWKk
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA.png" group-title="AR| MBC/ROTANA",AR| MBC DRAMA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7741&extension=ts&play_token=fuhgHnVl1x
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA.png" group-title="AR| MBC/ROTANA",AR| MBC DRAMA SD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=880188&extension=ts&play_token=YBgyFQ2f9g
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7740.png" group-title="AR| MBC/ROTANA",AR| MBC MASR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7740&extension=ts&play_token=j7zWHKnWKE
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7739.png" group-title="AR| MBC/ROTANA",AR| MBC MASR 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7739&extension=ts&play_token=gqLay1QC2u
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7738.png" group-title="AR| MBC/ROTANA",AR| MBC MAX
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7738&extension=ts&play_token=uZL0KkI0UG
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/47859.png" group-title="AR| MBC/ROTANA",AR| MBC IRAQ FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=47859&extension=ts&play_token=m36VayEgLS
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/529523.png" group-title="AR| MBC/ROTANA",AR| MBC VARIETY PLUS FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=529523&extension=ts&play_token=R8Ge3H8aD8
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1543653.png" group-title="AR| MBC/ROTANA",AR| MBC DOCUMENTARY 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1543653&extension=ts&play_token=R6kkMCigBI
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765957.png" group-title="AR| MBC/ROTANA",AR| MBC ZOOM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765957&extension=ts&play_token=M7SQkTq9WB
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765956.png" group-title="AR| MBC/ROTANA",AR| MBC PLUS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765956&extension=ts&play_token=Suv2iRo762
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765955.png" group-title="AR| MBC/ROTANA",AR| MBC NINE
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765955&extension=ts&play_token=rexLtEXkKZ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765954.png" group-title="AR| MBC/ROTANA",AR| MBC MOVIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765954&extension=ts&play_token=J4h0boAzYM
+#EXTINF:-1 tvg-logo="https://logo.protv.cc/piconsnew/mbc.png" group-title="AR| MBC/ROTANA",AR| MBC GEOGRAPHIC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765953&extension=ts&play_token=rfYrqxZ87p
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1543652.png" group-title="AR| MBC/ROTANA",AR| MBC ANAKEED 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1543652&extension=ts&play_token=Hpn6s7ZPek
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765946.png" group-title="AR| MBC/ROTANA",AR| MBC PREMIUM 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765946&extension=ts&play_token=eLkPSMppo7
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765947.png" group-title="AR| MBC/ROTANA",AR| MBC PREMIUM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765947&extension=ts&play_token=QjCUp28Cgm
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765940.png" group-title="AR| MBC/ROTANA",AR| MBC SEVEN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765940&extension=ts&play_token=e2MrKE5PfN
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765952.png" group-title="AR| MBC/ROTANA",AR| MBC EIGHT
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765952&extension=ts&play_token=NVb4WgTp4y
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765951.png" group-title="AR| MBC/ROTANA",AR| MBC ELIFE
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765951&extension=ts&play_token=zVAklKX74X
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765950.png" group-title="AR| MBC/ROTANA",AR| MBC ANIME
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765950&extension=ts&play_token=cWFmRbGT0S
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765949.png" group-title="AR| MBC/ROTANA",AR| MBC TOON
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765949&extension=ts&play_token=uA5hhfxsWz
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765948.png" group-title="AR| MBC/ROTANA",AR| MBC TEN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765948&extension=ts&play_token=R6oj7bsnfz
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1765945.png" group-title="AR| MBC/ROTANA",AR| MBC SYRYA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1765945&extension=ts&play_token=d6M1S9HtWd
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1543651.png" group-title="AR| MBC/ROTANA",AR| MBC TOONS 2 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1543651&extension=ts&play_token=bn2IUBr2O1
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1543650.png" group-title="AR| MBC/ROTANA",AR| MBC TOONS 1 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1543650&extension=ts&play_token=7d6EWxIcXv
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1021118.png" group-title="AR| MBC/ROTANA",AR| MBC+ TOON FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1021118&extension=ts&play_token=tN0qwzYuvV
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/718442.png" group-title="AR| MBC/ROTANA",AR| MBC+ LIFE FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=718442&extension=ts&play_token=UYQWnnlrFY
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-1.png" group-title="AR| MBC/ROTANA",AR| MBC+ GEOGRAPHIC FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1021117&extension=ts&play_token=rmOQWXNL1W
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/643946.png" group-title="AR| MBC/ROTANA",AR| MBC+ POWER FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=643946&extension=ts&play_token=EWHsV9mHyY
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/661640.png" group-title="AR| MBC/ROTANA",AR| MBC+ POWER SPORT FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=661640&extension=ts&play_token=8U4diuQesB
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/228703.png" group-title="AR| MBC/ROTANA",AR| RESSALA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=228703&extension=ts&play_token=3teV50pn1C
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/6683.png" group-title="AR| MBC/ROTANA",AR| ART CINEMA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6683&extension=ts&play_token=LgQkaAYsUL
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ZEE-AFLAM.png" group-title="AR| MBC/ROTANA",AR| ZEE AFLAM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6593&extension=ts&play_token=4XiswYeS1q
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/6678.png" group-title="AR| MBC/ROTANA",AR| ZEE ALWAN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6678&extension=ts&play_token=fFF6f2E4Qu
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/B4U-AFLAM.png" group-title="AR| MBC/ROTANA",AR| B4U AFLAM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6677&extension=ts&play_token=NbmrGkd89C
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/6676.png" group-title="AR| MBC/ROTANA",AR| B4U PLUS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6676&extension=ts&play_token=TLC6gUOnkZ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/925294.png" group-title="AR| MBC/ROTANA",AR| ART HEKAYAT 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=925294&extension=ts&play_token=s1V3pL67bC
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/6680.png" group-title="AR| MBC/ROTANA",AR| ART HEKAYAT 1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6680&extension=ts&play_token=PjDj7XjhUE
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/925293.png" group-title="AR| MBC/ROTANA",AR| ART HEKAYAT 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=925293&extension=ts&play_token=uS8tXzQiZe
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/255867.png" group-title="AR| MBC/ROTANA",AR| ART HEKAYAT 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=255867&extension=ts&play_token=6gBlYtlsUm
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ART-AFLAM-1.png" group-title="AR| MBC/ROTANA",AR| ART AFLAM 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=925292&extension=ts&play_token=qkRWiyLZYB
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ART-AFLAM-1.png" group-title="AR| MBC/ROTANA",AR| ART AFLAM 1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6682&extension=ts&play_token=i8XtrG2vDR
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ART-AFLAM-2.png" group-title="AR| MBC/ROTANA",AR| ART AFLAM 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=925291&extension=ts&play_token=xlR4Tqe9Dv
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ART-AFLAM-2.png" group-title="AR| MBC/ROTANA",AR| ART AFLAM 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=255866&extension=ts&play_token=9IUUclB9jK
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/925290.png" group-title="AR| MBC/ROTANA",AR| ART CINEMA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=925290&extension=ts&play_token=D7cMeXL5sC
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/ART-AMERICA.png" group-title="AR| MBC/ROTANA",AR| ART AMERICA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1611276&extension=ts&play_token=LhBbHRviYq
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1611275.png" group-title="AR| MBC/ROTANA",AR| ART MOVIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1611275&extension=ts&play_token=GVK7R3EHQG
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1406217.png" group-title="AR| MBC/ROTANA",AR| ART TARAB
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1406217&extension=ts&play_token=yqjzOdGJF8
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/295585.png" group-title="AR| MBC/ROTANA",AR| ROTANA M+ HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=295585&extension=ts&play_token=RAbml5sdLC
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/228699.png" group-title="AR| MBC/ROTANA",AR| ROTANA KHALIJEAH FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=228699&extension=ts&play_token=RddrASZLoh
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/38589.png" group-title="AR| MBC/ROTANA",AR| ROTANA KHALIJAH HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=38589&extension=ts&play_token=dc4iIGWinE
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/6672.png" group-title="AR| MBC/ROTANA",AR| ROTANA CINEMA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6672&extension=ts&play_token=q7QyC7LtTE
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ROTANA.png" group-title="AR| MBC/ROTANA",AR| ROTANA DRAMA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=228698&extension=ts&play_token=N1kio7fkkj
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ROTANA.png" group-title="AR| MBC/ROTANA",AR| ROTANA DRAMA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6671&extension=ts&play_token=HOwMBgT0EJ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ROTANA.png" group-title="AR| MBC/ROTANA",AR| ROTANA CLASSIC FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=228700&extension=ts&play_token=KedOwqqRrN
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ROTANA.png" group-title="AR| MBC/ROTANA",AR| ROTANA CLASSIC HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6670&extension=ts&play_token=TsSpEzZO8q
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/228701.png" group-title="AR| MBC/ROTANA",AR| ROTANA CINEMA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=228701&extension=ts&play_token=z2TaABeXDW
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/228702.png" group-title="AR| MBC/ROTANA",AR| ROTANA COMEDY FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=228702&extension=ts&play_token=r94aU3sHe9
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/6674.png" group-title="AR| MBC/ROTANA",AR| ROTANA COMEDY HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6674&extension=ts&play_token=SKA75AogQ6
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/151664.png" group-title="AR| MBC/ROTANA",AR| ROTANA COMEDY HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=151664&extension=ts&play_token=SLkgg3aWj0
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ROTANA.png" group-title="AR| MBC/ROTANA",AR| ROTANA MUSIC FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=228697&extension=ts&play_token=cI475GA1mI
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ROTANA.png" group-title="AR| MBC/ROTANA",AR| ROTANA MUSIC HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6669&extension=ts&play_token=qSuXtQZPUd
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/6668.png" group-title="AR| MBC/ROTANA",AR| ROTANA CLIP
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6668&extension=ts&play_token=1mwodfpGQ6
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/923466.png" group-title="AR| MBC/ROTANA",AR| ROTANA CLIP HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=923466&extension=ts&play_token=PHjdSLxf6s
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/923467.png" group-title="AR| MBC/ROTANA",AR| ROTANA CLIP FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=923467&extension=ts&play_token=RZ3r9k1Uoo
+#EXTINF:-1 group-title="AR| MBC/ROTANA",##### MYHD #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=812536&extension=ts&play_token=1wRmqJKhFM
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189437.png" group-title="AR| MBC/ROTANA",MYHD| MBC 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189437&extension=ts&play_token=M99DktW1wf
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7241.png" group-title="AR| MBC/ROTANA",MYHD| MBC HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7241&extension=ts&play_token=V3EGn94yas
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189438.png" group-title="AR| MBC/ROTANA",MYHD| MBC 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189438&extension=ts&play_token=hrPJklwCto
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7240.png" group-title="AR| MBC/ROTANA",MYHD| MBC 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7240&extension=ts&play_token=0kIen16bNx
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189439.png" group-title="AR| MBC/ROTANA",MYHD| MBC 3 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189439&extension=ts&play_token=KbfoJVa9qk
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7239.png" group-title="AR| MBC/ROTANA",MYHD| MBC 3 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7239&extension=ts&play_token=3Pi7hB9ShI
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189440.png" group-title="AR| MBC/ROTANA",MYHD| MBC 4 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189440&extension=ts&play_token=44J1Q0xcOs
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7238.png" group-title="AR| MBC/ROTANA",MYHD| MBC 4 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7238&extension=ts&play_token=UC9CGabLQc
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189450.png" group-title="AR| MBC/ROTANA",MYHD| MBC 5 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189450&extension=ts&play_token=we38SikJop
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7237.png" group-title="AR| MBC/ROTANA",MYHD| MBC ACTION HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7237&extension=ts&play_token=5yDV3aBBpp
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189441.png" group-title="AR| MBC/ROTANA",MYHD| MBC ACTION FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189441&extension=ts&play_token=6nGaXyuM2f
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189445.png" group-title="AR| MBC/ROTANA",MYHD| MBC BOLLYWOOD FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189445&extension=ts&play_token=05n8LREwK7
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/70079.png" group-title="AR| MBC/ROTANA",MYHD| MBC BOLLYWOOD HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=70079&extension=ts&play_token=Rn0kg9inW2
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA.png" group-title="AR| MBC/ROTANA",MYHD| MBC DRAMA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7236&extension=ts&play_token=N2eXVxMazN
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA.png" group-title="AR| MBC/ROTANA",MYHD| MBC DRAMA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189442&extension=ts&play_token=CmZtEwgxEE
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA-PLUS.png" group-title="AR| MBC/ROTANA",MYHD| MBC PLUS DRAMA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189448&extension=ts&play_token=wtt77xGlhT
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA-PLUS.png" group-title="AR| MBC/ROTANA",MYHD| MBC DRAMA PLUS HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=21686&extension=ts&play_token=X6BWTLLUFO
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189443.png" group-title="AR| MBC/ROTANA",MYHD| MBC MASR 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189443&extension=ts&play_token=CyPUOXhQhh
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189444.png" group-title="AR| MBC/ROTANA",MYHD| MBC MASR 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189444&extension=ts&play_token=4go0wjKSIS
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/70078.png" group-title="AR| MBC/ROTANA",MYHD| MBC MASER 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=70078&extension=ts&play_token=OkmidKGxRd
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7234.png" group-title="AR| MBC/ROTANA",MYHD| MBC MAX HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7234&extension=ts&play_token=o6LJPxfnI9
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189446.png" group-title="AR| MBC/ROTANA",MYHD| MBC MAX FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189446&extension=ts&play_token=oC7AazGSxB
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189449.png" group-title="AR| MBC/ROTANA",MYHD| MBC VARIETY FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189449&extension=ts&play_token=HJxvG3iuZD
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/189447.png" group-title="AR| MBC/ROTANA",MYHD| MBC IRAQ  FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=189447&extension=ts&play_token=GLwVWB1o9F
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/70075.png" group-title="AR| MBC/ROTANA",MYHD| DOCUBOX HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=70075&extension=ts&play_token=qK1QDC8SKa
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MY-HD.png" group-title="AR| MBC/ROTANA",MYHD| MUSIC ALWAYS HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=70069&extension=ts&play_token=WKHBe0Cdi5
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/70061.png" group-title="AR| MBC/ROTANA",MYHD| PLANET EARTH HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=70061&extension=ts&play_token=ZtNgeUwIpK
+#EXTINF:-1 group-title="AR| MBC/ROTANA",##### GOBX GROUP #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695038&extension=ts&play_token=f00VX6s5eH
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/REELPX-UNLIMITED.png" group-title="AR| MBC/ROTANA",GOBX| REELPX UNLIMITED
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1556642&extension=ts&play_token=dNS3xn3a0E
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/REELPX-FAMILY.png" group-title="AR| MBC/ROTANA",GOBX| REELPX FAMILY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1556641&extension=ts&play_token=rUJUKepB0E
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1556640.png" group-title="AR| MBC/ROTANA",GOBX| REELPX COMEDY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1556640&extension=ts&play_token=jLkxk8Rcmd
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1556639.png" group-title="AR| MBC/ROTANA",GOBX| REELPX ACTION
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1556639&extension=ts&play_token=qn4Ljh6Lgn
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1556638.png" group-title="AR| MBC/ROTANA",GOBX| REELPX CRIME
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1556638&extension=ts&play_token=eJLWxdXRcE
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695037.png" group-title="AR| MBC/ROTANA",GOBX| MBC 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695037&extension=ts&play_token=QzlQfLKGzl
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695036.png" group-title="AR| MBC/ROTANA",GOBX| MBC 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695036&extension=ts&play_token=eH4N7GIdVj
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695035.png" group-title="AR| MBC/ROTANA",GOBX| MBC 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695035&extension=ts&play_token=Qnz4AcnMDt
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695034.png" group-title="AR| MBC/ROTANA",GOBX| MBC 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695034&extension=ts&play_token=64kpOSTlOl
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695032.png" group-title="AR| MBC/ROTANA",GOBX| MBC 3 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695032&extension=ts&play_token=d3jJhpT0tV
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695031.png" group-title="AR| MBC/ROTANA",GOBX| MBC 4 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695031&extension=ts&play_token=0qfBrvqBtj
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695030.png" group-title="AR| MBC/ROTANA",GOBX| MBC 4 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695030&extension=ts&play_token=DoJwgIwPZm
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695029.png" group-title="AR| MBC/ROTANA",GOBX| MBC 5 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695029&extension=ts&play_token=YYgLe63mRg
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695028.png" group-title="AR| MBC/ROTANA",GOBX| MBC 5 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695028&extension=ts&play_token=jKC4XRG4so
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA.png" group-title="AR| MBC/ROTANA",GOBX| MBC DRAMA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695027&extension=ts&play_token=ErlDB6qEfV
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA.png" group-title="AR| MBC/ROTANA",GOBX| MBC DRAMA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695026&extension=ts&play_token=FsaieB9eS7
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695025.png" group-title="AR| MBC/ROTANA",GOBX| MBC ACTION FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695025&extension=ts&play_token=SSVQf4xe6T
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695023.png" group-title="AR| MBC/ROTANA",GOBX| MBC MASR 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695023&extension=ts&play_token=4cVCh0HJLa
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695022.png" group-title="AR| MBC/ROTANA",GOBX| MBC MASR 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695022&extension=ts&play_token=bmIy9yagYo
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695021.png" group-title="AR| MBC/ROTANA",GOBX| MBC MASR 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695021&extension=ts&play_token=sp9U6kW0Ba
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695020.png" group-title="AR| MBC/ROTANA",GOBX| MBC MASR 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695020&extension=ts&play_token=NyMvBqWObi
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695018.png" group-title="AR| MBC/ROTANA",GOBX| MBC IRAQ HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695018&extension=ts&play_token=ZkKZeqij43
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA.png" group-title="AR| MBC/ROTANA",GOBX| MBC DRAMA+ FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695017&extension=ts&play_token=cGE7R4zBHu
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA.png" group-title="AR| MBC/ROTANA",GOBX| MBC DRAMA+ HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695016&extension=ts&play_token=uRP1FV7TL7
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695015.png" group-title="AR| MBC/ROTANA",GOBX| MBC VARIETY FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695015&extension=ts&play_token=1SX6Ne4fgY
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695014.png" group-title="AR| MBC/ROTANA",GOBX| MBC VARIETY HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695014&extension=ts&play_token=GFb7jCKwtB
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695013.png" group-title="AR| MBC/ROTANA",GOBX| MBC MAX HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695013&extension=ts&play_token=7kRJsAFTqo
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",###### NETFLIX GERMANY ######
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896963&extension=ts&play_token=2K2jkUiMQ8
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 1 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896962&extension=ts&play_token=eNE9yIWDzt
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 2 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896961&extension=ts&play_token=rE2CTK34tg
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 3 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896960&extension=ts&play_token=NMTMLbstYs
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 4 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896959&extension=ts&play_token=JxbONzB5ve
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 5 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896958&extension=ts&play_token=BXIVXEOFXP
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 6 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896957&extension=ts&play_token=OIEE5ojWEA
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 7 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896956&extension=ts&play_token=LVfWZZ5MQo
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 8 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896955&extension=ts&play_token=9EcknwQa4c
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 9 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896954&extension=ts&play_token=cxzYl19THT
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 10 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896953&extension=ts&play_token=G6qraSOWQi
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 11 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896952&extension=ts&play_token=mRWexIrCxR
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 12 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896951&extension=ts&play_token=a8ma4Oh27D
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 13 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896950&extension=ts&play_token=tFmI7o70Lr
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 14 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896949&extension=ts&play_token=3gDv7l8JjP
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DE 15 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896948&extension=ts&play_token=DXu1xb1VoP
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| Resident Evil 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896933&extension=ts&play_token=MZ1Pt36Hpu
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The 7 Lives of Lea 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896932&extension=ts&play_token=eTP4G27AbH
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Big Shot Game Show 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896931&extension=ts&play_token=Z2YNB2QNyg
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Boss Baby Back in the Crib 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896930&extension=ts&play_token=gy5C2Hu6DE
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Future Diary 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896929&extension=ts&play_token=U8IYM4EDBZ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Future Of 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896928&extension=ts&play_token=2TOHzJqeLa
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The G Word with Adam Conover 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896927&extension=ts&play_token=uZLKQqQg4a
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Hungry and the Hairy 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896926&extension=ts&play_token=6DY6nn4dtM
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Life and Movies of Ersan Kuneri 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896925&extension=ts&play_token=2bnw0BlWC8
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Lincoln Lawyer 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896924&extension=ts&play_token=HfjSyDdjK7
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Longest Night 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896923&extension=ts&play_token=LUTQPapsqs
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Pentaverate 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896922&extension=ts&play_token=VVbMcl7qAS
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Perfect Mother 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896921&extension=ts&play_token=bE297L7ibh
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| The Ultimatum Marry or Move On 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896920&extension=ts&play_token=Fy1rBQ9a19
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| Two Summers 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896919&extension=ts&play_token=qrUKL1T7uv
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| Vampire in the Garden 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896918&extension=ts&play_token=INZbja8tSi
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| Web of Make Believe Death Lies and the Internet 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896917&extension=ts&play_token=rDtKu0Jm7w
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| Wild Babies 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1896916&extension=ts&play_token=NipUnxrnmo
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",##### NETFLIX 4K #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642120&extension=ts&play_token=0yN6K5wY5i
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 1 4K+
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642119&extension=ts&play_token=1zGK7g7YYB
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX ACTION
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414062&extension=ts&play_token=QEVqyxyAGD
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX AFLAM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414063&extension=ts&play_token=IpDKE9QBfW
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX ALWAN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414071&extension=ts&play_token=0cnOGsokKd
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX CIMA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414061&extension=ts&play_token=lpr9UhStzN
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX CINEMA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414060&extension=ts&play_token=o4RHZrb9xg
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX CLASSIC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414073&extension=ts&play_token=xP2Sf1iQgx
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX COMEDY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414064&extension=ts&play_token=jpkxmDIPwS
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX DRAMA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414065&extension=ts&play_token=HF2ZybcPqn
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX FAMILY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414066&extension=ts&play_token=3E86SQAtSZ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX FILM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414067&extension=ts&play_token=XngBGKmPpw
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX HOME CINEMA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414059&extension=ts&play_token=FDJLyXSkTb
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MIX
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414068&extension=ts&play_token=K0CW32vazN
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX SHOW
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414069&extension=ts&play_token=dGzksdYrM6
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX THEATER
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414074&extension=ts&play_token=Wodql0K1j9
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX TIME
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414070&extension=ts&play_token=mpXI8vquXD
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX ZAMAN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1414072&extension=ts&play_token=N0MdWiLYWv
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",###### NETFLIX FHD ######
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642118&extension=ts&play_token=7BOhGTBnNm
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642117&extension=ts&play_token=D5YMyIHhbb
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642116&extension=ts&play_token=DQptKUcjBI
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 3 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642115&extension=ts&play_token=n63cwwOdqe
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 4 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642114&extension=ts&play_token=2K7nNkjBOz
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 5 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642113&extension=ts&play_token=JYYbz1jAbc
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 6 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642112&extension=ts&play_token=Qv8Hazz9mI
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 7 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642111&extension=ts&play_token=woa8LrwHIR
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 8 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642110&extension=ts&play_token=yVuq996gBe
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 9 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642109&extension=ts&play_token=M9rD6MsppF
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| NETFLIX",AR| NETFLIX MOVIES 10 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642108&extension=ts&play_token=yXPdUr4jZH
+#EXTINF:-1 group-title="AR| MOROCCO AM +6H",##### MOROCCO +6H NA #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815503&extension=ts&play_token=3u85ysBzqe
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815502.png" group-title="AR| MOROCCO AM +6H",AR| AL AOULA FHD +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815502&extension=ts&play_token=yO6R3D63WX
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815501.png" group-title="AR| MOROCCO AM +6H",AR| 2M MONDE +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815501&extension=ts&play_token=TKMhGfIRKX
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815500.png" group-title="AR| MOROCCO AM +6H",AR| ARRYADIA LIVE HD +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815500&extension=ts&play_token=h6jQw5rBYX
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815499.png" group-title="AR| MOROCCO AM +6H",AR| ARRABIAA HD +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815499&extension=ts&play_token=4vnDWZAaXh
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815498.png" group-title="AR| MOROCCO AM +6H",AR| MEDI 1 TV HD +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815498&extension=ts&play_token=zkvVcD9t9D
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815497.png" group-title="AR| MOROCCO AM +6H",AR| AL MAGHRIBIA FHD +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815497&extension=ts&play_token=RY05f9L1MD
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815496.png" group-title="AR| MOROCCO AM +6H",AR| ASSADISSA HD +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815496&extension=ts&play_token=aGdeIVF65S
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/tamazight.png" group-title="AR| MOROCCO AM +6H",AR| TAMAZIGHT HD +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815495&extension=ts&play_token=23LqhaIMUI
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815494.png" group-title="AR| MOROCCO AM +6H",AR| M24 MAROC +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815494&extension=ts&play_token=je61cgdpt2
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1948900.png" group-title="AR| MOROCCO AM +6H",AR| ATHAQAFIA 4K +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1948900&extension=ts&play_token=t8YJe2lnBX
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1948899.png" group-title="AR| MOROCCO AM +6H",AR| AL AOULA LAAYOUNE 4K +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1948899&extension=ts&play_token=54o7mHKgAQ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815493.png" group-title="AR| MOROCCO AM +6H",AR| TELE MAROC +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815493&extension=ts&play_token=vLes5Y3dWg
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815492.png" group-title="AR| MOROCCO AM +6H",AR| CHADA TV +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815492&extension=ts&play_token=O28BjOq2Dk
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/815491.png" group-title="AR| MOROCCO AM +6H",AR| AL ONS TV +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815491&extension=ts&play_token=vPaJWiqNsy
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1948901.png" group-title="AR| MOROCCO AM +6H",AR| AL HAQIQA +6H
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1948901&extension=ts&play_token=EPKT5FXPGU
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/157573.png" group-title="AR| MOROCCO",######  MOROCCO HD #######
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=157573&extension=ts&play_token=lphSSAJ7hk
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1887445.png" group-title="AR| MOROCCO",AR| ARRYADIA 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1887445&extension=ts&play_token=eGVGFHRUoV
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1887444.png" group-title="AR| MOROCCO",AR| ARRYADIA 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1887444&extension=ts&play_token=zvCZhpr1qi
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1887443.png" group-title="AR| MOROCCO",AR| ARRYADIA 3  HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1887443&extension=ts&play_token=cUSJPGdGlN
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/891356.png" group-title="AR| MOROCCO",AR| Al AOULA INTER SD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=891356&extension=ts&play_token=ummhub4cJX
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/891367.png" group-title="AR| MOROCCO",AR| Al AOULA INTER HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=891367&extension=ts&play_token=Z0Vpm3O16B
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/7625.png" group-title="AR| MOROCCO",AR| Al AOULA INTER FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7625&extension=ts&play_token=WVX6iEW22A
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/6736.png" group-title="AR| MOROCCO",AR| 2M MONDE
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6736&extension=ts&play_token=pS6ZsIAclC
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/208315.png" group-title="AR| MOROCCO",AR| 2M NATIONAL
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=208315&extension=ts&play_token=hbCH3otvmD
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/969051.png" group-title="AR| MOROCCO",AR| ARRIADIA TNT HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=969051&extension=ts&play_token=nkmESOEcEn
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/891355.png" group-title="AR| MOROCCO",AR| ARRYADIA LIVE SD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=891355&extension=ts&play_token=backhE8FUm
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/7624.png" group-title="AR| MOROCCO",AR| ARRYADIA LIVE HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7624&extension=ts&play_token=QZFki96CoY
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/157576.png" group-title="AR| MOROCCO",AR| ARRYADIA LIVE FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=157576&extension=ts&play_token=ffWbI3SQc7
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1592016.png" group-title="AR| MOROCCO",AR| ARRYADIA OLYMPICS FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1592016&extension=ts&play_token=MwPs5l225B
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1592017.png" group-title="AR| MOROCCO",AR| ARRYADIA OLYMPICS HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1592017&extension=ts&play_token=VxHUaUTt8c
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1592015.png" group-title="AR| MOROCCO",AR| ARRYADIA OLYMPICS LQ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1592015&extension=ts&play_token=prKekgR88x
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/7623.png" group-title="AR| MOROCCO",AR| ARRABIAA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7623&extension=ts&play_token=qwWLup6pj1
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/7622.png" group-title="AR| MOROCCO",AR| MEDI 1 TV HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7622&extension=ts&play_token=xH7OBSLW8P
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1175371.png" group-title="AR| MOROCCO",AR| MEDI 1 MAGHREB TV HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1175371&extension=ts&play_token=XJrQ7GvyfH
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1791289.png" group-title="AR| MOROCCO",AR| MEDI 1 AFRIQUE
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1791289&extension=ts&play_token=i0Pq9ASib6
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/135183.png" group-title="AR| MOROCCO",AR| M24 MAROC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=135183&extension=ts&play_token=67OCwL5pSo
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/7619.png" group-title="AR| MOROCCO",AR| AL MAGHRABIA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7619&extension=ts&play_token=NTfQ1qt2PP
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/7620.png" group-title="AR| MOROCCO",AR| ASSADISSA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7620&extension=ts&play_token=D62UjeDv5j
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/7621.png" group-title="AR| MOROCCO",AR| TAMAZIGHT HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7621&extension=ts&play_token=tRSjj4AUdM
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/54175.png" group-title="AR| MOROCCO",AR| LAAYOUNE HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=54175&extension=ts&play_token=vC3Nj4ZS9Q
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1647351.png" group-title="AR| MOROCCO",AR| TV5 MONDE MAGHREB ORIENT
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1647351&extension=ts&play_token=qb0uG0aASA
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/6735.png" group-title="AR| MOROCCO",AR| TELE MAROC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6735&extension=ts&play_token=z0md5pQcYu
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/158825.png" group-title="AR| MOROCCO",AR| AL ONS TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=158825&extension=ts&play_token=rupBqvp5r5
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/191165.png" group-title="AR| MOROCCO",AR| MBC 5 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=191165&extension=ts&play_token=3MRYecFzaY
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/135184.png" group-title="AR| MOROCCO",AR| MBC 5
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=135184&extension=ts&play_token=9cE75am6Qs
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1636052.png" group-title="AR| MOROCCO",AR| FORJA TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1636052&extension=ts&play_token=rJqJLcK5fa
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/26298.png" group-title="AR| MOROCCO",AR| AFLAM TV 7
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=26298&extension=ts&play_token=jkAaFYJml1
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1655821.png" group-title="AR| MOROCCO",AR| AFLAM DADDAS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655821&extension=ts&play_token=ng9W2OfgBS
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1655820.png" group-title="AR| MOROCCO",AR| CASA STREET
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655820&extension=ts&play_token=Pg6uOwRvFt
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1655819.png" group-title="AR| MOROCCO",AR| MARRAKEDH DU RIRE
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655819&extension=ts&play_token=oHIbuPk1ho
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1655818.png" group-title="AR| MOROCCO",AR| MASRAHIYAT TELEMAROC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655818&extension=ts&play_token=1PbV9Np3Mx
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1655817.png" group-title="AR| MOROCCO",AR| ABDEL HALIM HAFEZ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655817&extension=ts&play_token=fggwmA7sFs
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1655816.png" group-title="AR| MOROCCO",AR| MOHAMED ABD EL WAHAB
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655816&extension=ts&play_token=iwfn7rxOxo
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1655815.png" group-title="AR| MOROCCO",AR| UMM KULTHUM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655815&extension=ts&play_token=Tk9npq07zh
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1655814.png" group-title="AR| MOROCCO",AR| SALWA ET ZOUBIR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655814&extension=ts&play_token=uBJsToTftG
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1655813.png" group-title="AR| MOROCCO",AR| TOP MOVIES AJNABI 2024
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655813&extension=ts&play_token=z1ErkvpcW2
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1545754.png" group-title="AR| MOROCCO",AR| MASTERCHEF MAROC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1545754&extension=ts&play_token=IXUJd35YpN
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1545755.png" group-title="AR| MOROCCO",AR| MASTERCHEF MAROC CELEBRITY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1545755&extension=ts&play_token=rFVvHvizJ2
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/815541.png" group-title="AR| MOROCCO",AR| TOPMAX MOVIES HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=815541&extension=ts&play_token=0A3rY70sJN
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/867490.png" group-title="AR| MOROCCO",AR| SHAHID MUSALSALAT
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=867490&extension=ts&play_token=RATi6uKPZb
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/867489.png" group-title="AR| MOROCCO",AR| SHAHID AFLAM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=867489&extension=ts&play_token=K2W10lVi1B
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/867488.png" group-title="AR| MOROCCO",AR| SHAHID KIDS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=867488&extension=ts&play_token=DZGnjvMJEo
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/156567.png" group-title="AR| MOROCCO",AR| CHADA TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=156567&extension=ts&play_token=I3mRbcbmGh
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1559658.png" group-title="AR| MOROCCO",AR| SALAH O FATI
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1559658&extension=ts&play_token=C3eH6nIQLF
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1559657.png" group-title="AR| MOROCCO",AR| KABOUR ET LAHBIB
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1559657&extension=ts&play_token=nUhdI1iT7g
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1559656.png" group-title="AR| MOROCCO",AR| AFLAM AMAZIGHYA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1559656&extension=ts&play_token=8IEpUSpzYF
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1559655.png" group-title="AR| MOROCCO",AR| المكتوب
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1559655&extension=ts&play_token=r2bLIfNXfk
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1559654.png" group-title="AR| MOROCCO",AR| CYCLING MAROC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1559654&extension=ts&play_token=qrU9Sa2xU8
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/867491.png" group-title="AR| MOROCCO",AR| KHARAZ POLICIER
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=867491&extension=ts&play_token=NShs2FS6TH
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1187704.png" group-title="AR| MOROCCO",AR| SOU7LIFA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1187704&extension=ts&play_token=c65uzLPfkz
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1187702.png" group-title="AR| MOROCCO",AR| ABDELBASSET ABDESSAMAD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1187702&extension=ts&play_token=UV6ZIWEbQ1
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1187701.png" group-title="AR| MOROCCO",AR| AMOUDDOU
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1187701&extension=ts&play_token=QZzt0PNPgP
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1187700.png" group-title="AR| MOROCCO",AR| AMOU YAZID
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1187700&extension=ts&play_token=oFU8AVHuf3
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/821045.png" group-title="AR| MOROCCO",AR| BIKE CHANNEL
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=821045&extension=ts&play_token=lzR6xcsriZ
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/814572.png" group-title="AR| MOROCCO",AR| BEST OF KIDS MA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=814572&extension=ts&play_token=iiXX9CczDy
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1554863.png" group-title="AR| MOROCCO",MALHOUN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1554863&extension=ts&play_token=vmLi6xR6o5
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1554864.png" group-title="AR| MOROCCO",ABDERRAHIM SOUIRI
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1554864&extension=ts&play_token=RzEG4uR2wP
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1554693.png" group-title="AR| MOROCCO",EID SONGS KIDS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1554693&extension=ts&play_token=LujtATjfS8
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1554691.png" group-title="AR| MOROCCO",تكبيرات العشر من ذي الحجة 2024
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1554691&extension=ts&play_token=Gv9MN1dAhu
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/439552.png" group-title="AR| MOROCCO",##### MOROCCO MUSIC #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=439552&extension=ts&play_token=LEe7dABCwz
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1004279.png" group-title="AR| MOROCCO",AR| CHEB KHALED
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1004279&extension=ts&play_token=vkvMMRcR1O
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/814570.png" group-title="AR| MOROCCO",AR| ATLAS MUSIC MA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=814570&extension=ts&play_token=IvFUllnpq0
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/814568.png" group-title="AR| MOROCCO",AR| CHLEU7 MUSIC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=814568&extension=ts&play_token=N36kFus5pn
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/813365.png" group-title="AR| MOROCCO",AR| RIF MUSIC MA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=813365&extension=ts&play_token=nGYHOH3xB9
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1187706.png" group-title="AR| MOROCCO",AR| REGGADA MUSIC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1187706&extension=ts&play_token=krSNCyO7Mv
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1187705.png" group-title="AR| MOROCCO",AR| SHARKI MUSIC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1187705&extension=ts&play_token=gJ7IILtEAy
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1187703.png" group-title="AR| MOROCCO",AR| SOUSSI MUSIC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1187703&extension=ts&play_token=VwXsmHRSgN
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1187699.png" group-title="AR| MOROCCO",AR| KHALIJI MUSIC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1187699&extension=ts&play_token=NFVXiev68j
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/814569.png" group-title="AR| MOROCCO",AR| JBALA MUSIC MA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=814569&extension=ts&play_token=bv2AYiVipB
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/813364.png" group-title="AR| MOROCCO",AR| RAI MUSIC MA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=813364&extension=ts&play_token=Ozv8W8pETh
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/813366.png" group-title="AR| MOROCCO",AR| BEST RAI DZ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=813366&extension=ts&play_token=xYAS9gt2rr
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/813363.png" group-title="AR| MOROCCO",AR| BEST TOP HITS MIX MA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=813363&extension=ts&play_token=XZ7vBKflWW
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/439553.png" group-title="AR| MOROCCO",##### MOROCCO COOKING #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=439553&extension=ts&play_token=8c2Ig4Fv6U
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/813362.png" group-title="AR| MOROCCO",AR| CUISINE CHOUMICHA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=813362&extension=ts&play_token=glvKz4Yqus
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/157574.png" group-title="AR| MOROCCO",##### MOROCCO HEVC #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=157574&extension=ts&play_token=gKscG5FAm8
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/157581.png" group-title="AR| MOROCCO",AR| AL MAGHRIBIA HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=157581&extension=ts&play_token=gwnjmz3L5S
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/157579.png" group-title="AR| MOROCCO",AR| ASSADISSA HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=157579&extension=ts&play_token=YRpxVkX7eS
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/171798.png" group-title="AR| MOROCCO",AR| AFLAM 7 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=171798&extension=ts&play_token=iOugFsbjsK
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/157582.png" group-title="AR| MOROCCO",AR| TAMAZIGHT HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=157582&extension=ts&play_token=CcbWoU5S0r
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/157580.png" group-title="AR| MOROCCO",AR| TV5 MONDE STYLE HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=157580&extension=ts&play_token=b8ydayu1Kv
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/157575.png" group-title="AR| MOROCCO",##### MOROCCO TNT #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=157575&extension=ts&play_token=g1V9051rOo
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/21699.png" group-title="AR| MOROCCO",AR| TNT 2M
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=21699&extension=ts&play_token=2vtkI8iYm7
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1775705.png" group-title="AR| MOROCCO",AR| TNT 2M -4
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1775705&extension=ts&play_token=5yUSh5efXy
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/21698.png" group-title="AR| MOROCCO",AR| TNT AL OULA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=21698&extension=ts&play_token=b1vu0jJWHr
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/21695.png" group-title="AR| MOROCCO",AR| TNT ARRIADIA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=21695&extension=ts&play_token=m8fbxk3WoT
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/21696.png" group-title="AR| MOROCCO",AR| TNT ALMAGHRIBIA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=21696&extension=ts&play_token=82XllhMfkA
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/21694.png" group-title="AR| MOROCCO",AR| TNT ASSADISSA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=21694&extension=ts&play_token=tJXTiLjHKV
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/21692.png" group-title="AR| MOROCCO",AR| TNT TAMAZIGHT
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=21692&extension=ts&play_token=UCxfxTLwyD
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/21693.png" group-title="AR| MOROCCO",AR| TNT MEDI 1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=21693&extension=ts&play_token=fo6ENy9jZP
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/21697.png" group-title="AR| MOROCCO",AR| TNT AL AOULA LAYOUNE
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=21697&extension=ts&play_token=1NZEpkVkEF
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1295412.png" group-title="AR| MOROCCO",AR| أسرار النساء 1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1295412&extension=ts&play_token=pV6et0hElL
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1295413.png" group-title="AR| MOROCCO",AR| أسرار النساء 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1295413&extension=ts&play_token=dJKVFvpLce
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1295414.png" group-title="AR| MOROCCO",AR| أسرار النساء 3
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1295414&extension=ts&play_token=cRy29C2DwY
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1295411.png" group-title="AR| MOROCCO",AR| مال الدنيا
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1295411&extension=ts&play_token=0msY7J56eK
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1160299.png" group-title="AR| MOROCCO",AR| زينة و عزيزة
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1160299&extension=ts&play_token=t3OWshqpOB
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1160298.png" group-title="AR| MOROCCO",AR| دابا تزيان
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1160298&extension=ts&play_token=Z7lHyvMCmT
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1160297.png" group-title="AR| MOROCCO",AR| جروح
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1160297&extension=ts&play_token=tt78X7RAJ7
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1160296.png" group-title="AR| MOROCCO",AR| أولاد الدرب
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1160296&extension=ts&play_token=9LzEhSW1nj
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1160295.png" group-title="AR| MOROCCO",AR| كازا ستريت
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1160295&extension=ts&play_token=lAeff9yKGd
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1160294.png" group-title="AR| MOROCCO",AR| تزوج ماقالها ليا
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1160294&extension=ts&play_token=6e1ZSkmTRf
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1287199.png" group-title="AR| MOROCCO",AR| سلمات أبو البنات 3
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1287199&extension=ts&play_token=tDdkupfKAZ
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1287198.png" group-title="AR| MOROCCO",AR| سلمات أبو البنات 4
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1287198&extension=ts&play_token=cEUxTNUotl
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1287197.png" group-title="AR| MOROCCO",AR| سلمات أبو البنات 5
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1287197&extension=ts&play_token=XCEK5Whs8A
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1287196.png" group-title="AR| MOROCCO",AR| ولاد العم 1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1287196&extension=ts&play_token=9IpZYNqKk4
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/1287195.png" group-title="AR| MOROCCO",AR| ولاد العم 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1287195&extension=ts&play_token=AsveZUFEcl
+#EXTINF:-1 group-title="AR| KIDS",##### KIDS TV #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587355&extension=ts&play_token=oVy2CVHwUu
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587339.png" group-title="AR| KIDS",AR| ROTANA KIDS FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587339&extension=ts&play_token=USXrcyy8HE
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587338.png" group-title="AR| KIDS",AR| MAJID KIDS FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587338&extension=ts&play_token=VQZHhPXqUs
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587337.png" group-title="AR| KIDS",AR| MAJID KIDS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587337&extension=ts&play_token=D0Og4DczCd
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387896.png" group-title="AR| KIDS",AR| ADNAN & LINA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387896&extension=ts&play_token=OtJcuF2tBl
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/BILL-_-SEBASTIAN.png" group-title="AR| KIDS",AR| BILL & SEBASTIAN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387892&extension=ts&play_token=xtY5rwgLts
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/CARTOON-NETWORK.png" group-title="AR| KIDS",AR| CARTOON NETWORK
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387909&extension=ts&play_token=HVEedDxsqk
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/COCOMELON-AR.png" group-title="AR| KIDS",AR| COCOMELON AR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387899&extension=ts&play_token=uQFtDH0Noq
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387900.png" group-title="AR| KIDS",AR| COCOMELON EN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387900&extension=ts&play_token=wWBihKI3ME
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/SIRAG.png" group-title="AR| KIDS",AR| KIDS ISLAMIC HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=161255&extension=ts&play_token=JnelAcz1YO
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/SIRAG.png" group-title="AR| KIDS",AR| MASHA AND THE BEAR HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=161256&extension=ts&play_token=k3CMojzUZX
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/161257.png" group-title="AR| KIDS",AR| SIRAG 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=161257&extension=ts&play_token=BQxAoXQJUD
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/161258.png" group-title="AR| KIDS",AR| SIRAG 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=161258&extension=ts&play_token=ZFdOSkCQVD
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387891.png" group-title="AR| KIDS",AR| MASHA & THE BEAR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387891&extension=ts&play_token=fd9hDYVrc9
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387901.png" group-title="AR| KIDS",AR| MR BEAN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387901&extension=ts&play_token=4u9QGc0ykC
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/SHAUN-THE-SHEEP.png" group-title="AR| KIDS",AR| SHAUN THE SHEEP
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387893&extension=ts&play_token=21dkfp8Hrb
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387895.png" group-title="AR| KIDS",AR| SPONGEBOB
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387895&extension=ts&play_token=y4ZQFvVEuf
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387894.png" group-title="AR| KIDS",AR| TELETUBBIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387894&extension=ts&play_token=YZ3KMk6iwl
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387897.png" group-title="AR| KIDS",AR| THA SMURFS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387897&extension=ts&play_token=o4bYf1Vstu
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387902.png" group-title="AR| KIDS",AR| THREE BEARS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387902&extension=ts&play_token=tjuGmcnmsJ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387898.png" group-title="AR| KIDS",AR| TOM & JERRY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387898&extension=ts&play_token=nKAnkLdFW7
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/%d8%a8%d8%b7%d8%a7%d8%b1%d9%8a%d9%82-%d9%85%d8%af%d8%ba%d8%b4%d9%82%d8%b1.png" group-title="AR| KIDS",AR| بطاريق مدغشقر
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387904&extension=ts&play_token=jiY3Phy3I7
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/%d9%82%d8%b5%d8%b5-%d8%a7%d9%84%d8%a2%d8%b7%d9%81%d8%a7%d9%84.png" group-title="AR| KIDS",AR| قصص الآطفال
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387908&extension=ts&play_token=oCpAqueLMD
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/%d9%82%d8%b5%d8%b5-%d8%a7%d9%84%d8%a2%d9%8a%d8%a7%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86.jpg" group-title="AR| KIDS",AR| قصص الآيات في القرآن
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387907&extension=ts&play_token=LuFWB4w0FS
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/%d9%82%d8%b5%d8%b5-%d8%a7%d9%84%d8%a3%d9%86%d8%a8%d9%8a%d8%a7%d8%a1.png" group-title="AR| KIDS",AR| قصص الأنبياء
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387905&extension=ts&play_token=zhEz2Yt9ec
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/%d9%82%d8%b5%d8%b5-%d8%a7%d9%84%d8%a5%d9%86%d8%b3%d8%a7%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86.jpg" group-title="AR| KIDS",AR| قصص الإنسان في القرآن
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387906&extension=ts&play_token=fiW447jo5j
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/%d9%84%d9%8a%d8%ab-%d8%b0%d8%a7-%d9%83%d9%8a%d9%86%d8%ac.png" group-title="AR| KIDS",AR| ليث ذا كينج
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387903&extension=ts&play_token=VENU6IgZL4
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587334.png" group-title="AR| KIDS",AR| SPACE TOON 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587334&extension=ts&play_token=FzD9hdlkPl
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587333.png" group-title="AR| KIDS",AR| CN ARABIC CARTOON ARABIC FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587333&extension=ts&play_token=JbPbpES6Kt
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587332.png" group-title="AR| KIDS",AR| TAHA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587332&extension=ts&play_token=K6XsUzqtgz
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587330.png" group-title="AR| KIDS",AR| TOYOR AL JANEH
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587330&extension=ts&play_token=RNDYfml3of
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587327.png" group-title="AR| KIDS",AR| KOOGI TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587327&extension=ts&play_token=DoO4eLmy8t
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587326.png" group-title="AR| KIDS",AR| SHEHAB TV FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587326&extension=ts&play_token=bCYPD2EAPq
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587325.png" group-title="AR| KIDS",AR| SHEHAB TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587325&extension=ts&play_token=5UOud4HikZ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| KARAMEESH
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587323&extension=ts&play_token=o1604jHZRD
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1043995.png" group-title="AR| KIDS",AR| MARAH TV HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1043995&extension=ts&play_token=8t34Li5JJB
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/netflix.png" group-title="AR| KIDS",AR| NETFLIX KIDS 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=642107&extension=ts&play_token=VZ5DzV96DT
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/591478.png" group-title="AR| KIDS",AR| DISNEY+ 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591478&extension=ts&play_token=x00NJbeR6C
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/591477.png" group-title="AR| KIDS",AR| DISNEY+ 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591477&extension=ts&play_token=vAFqEVdC95
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587354.png" group-title="AR| KIDS",AR| CHU CHU 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587354&extension=ts&play_token=ithkiOKmuL
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| CHU CHU 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587353&extension=ts&play_token=ziGElWXz43
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/SIRAG.png" group-title="AR| KIDS",AR| MASHA AND THE BEAR HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=161256&extension=ts&play_token=k3CMojzUZX
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| SHAUN THE SHEEP HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587351&extension=ts&play_token=1bWNfCUPmy
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587345.png" group-title="AR| KIDS",AR| SIRAG 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587345&extension=ts&play_token=cqQfLFfcRW
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587344.png" group-title="AR| KIDS",AR| SIRAG 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587344&extension=ts&play_token=oyQJiObfO9
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| TOM AND JERRY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587343&extension=ts&play_token=ybPuViENDY
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| MR BEAN KIDS 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587342&extension=ts&play_token=v5AEa9RL6y
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| KIDS ISLAMIC 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587340&extension=ts&play_token=P1vrRDXL3d
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| SASOKI KIDS 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587341&extension=ts&play_token=wpSaZA5vZ8
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587322.png" group-title="AR| KIDS",AR| DOROS 1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587322&extension=ts&play_token=0nbYqmBmkX
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587321.png" group-title="AR| KIDS",AR| DOROS 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587321&extension=ts&play_token=R18siCmmBZ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587320.png" group-title="AR| KIDS",AR| DOROS 3
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587320&extension=ts&play_token=DtGbU4FGUR
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587319.png" group-title="AR| KIDS",AR| DOROS 4
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587319&extension=ts&play_token=BhDo2QbhWW
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587318.png" group-title="AR| KIDS",AR| DOROS 5
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587318&extension=ts&play_token=gqSYx2IMZE
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587317.png" group-title="AR| KIDS",AR| DOROS 6
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587317&extension=ts&play_token=943pLLHBTZ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587316.png" group-title="AR| KIDS",AR| DOROS 7
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587316&extension=ts&play_token=5B8tokXRGf
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587315.png" group-title="AR| KIDS",AR| DOROS 8
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587315&extension=ts&play_token=0IujuRK1So
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| DOROS 9
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587314&extension=ts&play_token=5RLdXBOcmA
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587313.png" group-title="AR| KIDS",AR| DOROS 10
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587313&extension=ts&play_token=JIz4bZ2Xr4
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/587312.png" group-title="AR| KIDS",AR| DOROS 11
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587312&extension=ts&play_token=yi7m8Jm7jS
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| DOROS 12
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587311&extension=ts&play_token=hNRmieST7e
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587310&extension=ts&play_token=tPaL6RZ5pQ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587309&extension=ts&play_token=N8cBXx68bz
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 3 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587308&extension=ts&play_token=OnbBUfS9Vq
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 4 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587307&extension=ts&play_token=hdcHUgbog2
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 5 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587306&extension=ts&play_token=KUpPPbbsAj
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 6 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587305&extension=ts&play_token=v7GxUo2e7B
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 7 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587304&extension=ts&play_token=FqeqvhQYTm
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 8 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587303&extension=ts&play_token=Zg7HS7wNqy
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 9 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587302&extension=ts&play_token=bByNYiE07q
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 10 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587301&extension=ts&play_token=6VZPhMUEAG
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 11 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587300&extension=ts&play_token=ol68TMORRZ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 12 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587299&extension=ts&play_token=bVsB5FRTVf
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 13 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587298&extension=ts&play_token=Wj7QXTKoye
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 14 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587297&extension=ts&play_token=pa9feBCvAl
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 15 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587296&extension=ts&play_token=1zDTZbv7OK
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/logos/KIDS-KIDS.png" group-title="AR| KIDS",AR| AKWAM KIDS 16 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=587295&extension=ts&play_token=hMtmx3GUaU
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1655781.png" group-title="AR| ITUNES 4K",AR| ITUNES PALESTINE
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655781&extension=ts&play_token=Pm8GzRjCBf
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/AMR-DIAB.png" group-title="AR| ITUNES 4K",AR| ITUNES AMR DIAB
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655780&extension=ts&play_token=4Kt3qZRNBF
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1655779.png" group-title="AR| ITUNES 4K",AR| ITUNES ASALA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655779&extension=ts&play_token=O2TSH9TNUY
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/MOHAMED-FOUAD.png" group-title="AR| ITUNES 4K",AR| ITUNES MOHAMED FOUAD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655778&extension=ts&play_token=PYXEdpdK5a
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/MOHAMED-HAMAKI.png" group-title="AR| ITUNES 4K",AR| ITUNES MOHAMED HAMAKI
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655777&extension=ts&play_token=83xFpsA6Zk
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/HANY-SHAKER.png" group-title="AR| ITUNES 4K",AR| ITUNES HANY SHAKER
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655776&extension=ts&play_token=HIMVYgmYZA
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/MOHAMED-MOHIE.png" group-title="AR| ITUNES 4K",AR| ITUNES MOHAMED MOHIE
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655775&extension=ts&play_token=ph4FKTceBH
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/MOHAMED-MOUNIR.png" group-title="AR| ITUNES 4K",AR| ITUNES MOHAMED MOUNIR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655774&extension=ts&play_token=FZptcFZ5Uc
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/TAMER-HOSNY.png" group-title="AR| ITUNES 4K",AR| ITUNES TAMER HOSNY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655773&extension=ts&play_token=KMPxL1SVDf
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/UMM-KULTHUM.png" group-title="AR| ITUNES 4K",AR| ITUNES UMM KULTHUM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655772&extension=ts&play_token=i2ZVFfSWbI
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/WAEL-JASSAR.png" group-title="AR| ITUNES 4K",AR| ITUNES WAEL JASSAR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655771&extension=ts&play_token=mLIkpHFPEX
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/HUSSAIN-AL-JASSMI.png" group-title="AR| ITUNES 4K",AR| ITUNES HUSSAIN AL JASSMI
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655770&extension=ts&play_token=WwTurNUks2
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/TAMER-ASHOUR.png" group-title="AR| ITUNES 4K",AR| ITUNES TAMER ASHOUR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655769&extension=ts&play_token=9OAI6TYKgF
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/HUSSAIN-AL-JASSMI.png" group-title="AR| ITUNES 4K",AR| ITUNES HUSSAIN AL JASSMI
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655770&extension=ts&play_token=WwTurNUks2
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/ELISSA.png" group-title="AR| ITUNES 4K",AR| ITUNES ELISSA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655767&extension=ts&play_token=sULT8D7POs
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/GEORGES-WASSOUF.png" group-title="AR| ITUNES 4K",AR| ITUNES GEORGES WASSOUF
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655766&extension=ts&play_token=7CgybujWH9
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/FAYROUZ.png" group-title="AR| ITUNES 4K",AR| ITUNES FAYROUZ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655765&extension=ts&play_token=qZEKqmpg3H
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/ANGHAM.png" group-title="AR| ITUNES 4K",AR| ITUNES ANGHAM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655764&extension=ts&play_token=y8sxbDmKhG
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/RAMY-SABRY.png" group-title="AR| ITUNES 4K",AR| ITUNES RAMY SABRY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655763&extension=ts&play_token=mKNjGybQvT
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/NANCY-AJRAM.png" group-title="AR| ITUNES 4K",AR| ITUNES NANCY AJRAM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655762&extension=ts&play_token=kqXx6gN9se
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/SHERIN.png" group-title="AR| ITUNES 4K",AR| ITUNES SHERIN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655761&extension=ts&play_token=ihAgc9HYnE
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/RAGHEB-ALAMA.png" group-title="AR| ITUNES 4K",AR| ITUNES RAGHEB ALAMA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655760&extension=ts&play_token=daetwTDEqH
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/arabic/KAZEM-AL-SAHER.png" group-title="AR| ITUNES 4K",AR| ITUNES KAZEM AL SAHER
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1655759&extension=ts&play_token=DAru2SJpPi
+#EXTINF:-1 group-title="AR| IRAQ",##### IRAQ #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=812531&extension=ts&play_token=kofW3yyGKA
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7804.png" group-title="AR| IRAQ",AR| AL SHARQIYA TV FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7804&extension=ts&play_token=roOQIDCjFx
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/23585.png" group-title="AR| IRAQ",AR| AL SHARQIYA NEWS FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=23585&extension=ts&play_token=hLV9xk25qH
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/441569.png" group-title="AR| IRAQ",AR| AL SHARQIYA NEWS 4K ᴿᴬᵂ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=441569&extension=ts&play_token=gXPKSiAn2V
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/23749.png" group-title="AR| IRAQ",AR| FUTURE IRAQ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=23749&extension=ts&play_token=0i3jFCItoB
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/809996.png" group-title="AR| IRAQ",AR|  AL WILAYAH TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=809996&extension=ts&play_token=ECFIjlkmb6
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/399650.png" group-title="AR| IRAQ",AR| 12 ARABIA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=399650&extension=ts&play_token=h4S4O6NoZP
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/8117.png" group-title="AR| IRAQ",AR| IRAQIA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=8117&extension=ts&play_token=JnOIE3JZVt
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/191130.png" group-title="AR| IRAQ",AR| UTV IRAQ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=191130&extension=ts&play_token=C7qwsQFFLa
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/922107.png" group-title="AR| IRAQ",AR| ASIL TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=922107&extension=ts&play_token=qnTsRsf1MP
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/922107.png" group-title="AR| IRAQ",AR| ASIL TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=922107&extension=ts&play_token=qnTsRsf1MP
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/8116.png" group-title="AR| IRAQ",AR| IRAQIA SPORT
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=8116&extension=ts&play_token=WrzsqmCrR4
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7604.png" group-title="AR| IRAQ",AR| IRAQIA NEWS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7604&extension=ts&play_token=ah9cfFQfRd
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1337907.png" group-title="AR| IRAQ",AR| IRAQ 24 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1337907&extension=ts&play_token=HLVT0ev7Kn
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1643882.png" group-title="AR| IRAQ",AR| AL RABIAA SPORT FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1643882&extension=ts&play_token=vCpSITFNym
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1649564.png" group-title="AR| IRAQ",AR| AL RABIAA SPORT 1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1649564&extension=ts&play_token=EW4QLKp3BH
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1649563.png" group-title="AR| IRAQ",AR| AL RABIAA SPORT 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1649563&extension=ts&play_token=rFkT37p7AQ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1649562.png" group-title="AR| IRAQ",AR| AL RABIAA SPORT +1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1649562&extension=ts&play_token=vJ4hHnDGlm
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1649561.png" group-title="AR| IRAQ",AR| AL RABIAA SPORT +2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1649561&extension=ts&play_token=HdzC0OOceg
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1649560.png" group-title="AR| IRAQ",AR| AL RABIAA VARIETY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1649560&extension=ts&play_token=KFO0zJIkeW
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1649559.png" group-title="AR| IRAQ",AR| AL RABIAA GEO
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1649559&extension=ts&play_token=3mu0Sw4rVO
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1649558.png" group-title="AR| IRAQ",AR| AL RABIAA MOVIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1649558&extension=ts&play_token=ZSiruYfjCY
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/591576.png" group-title="AR| IRAQ",AR| IRAQIA SPORT FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591576&extension=ts&play_token=8gwIlojEfN
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/922106.png" group-title="AR| IRAQ",AR| IRAQ TV NEWS FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=922106&extension=ts&play_token=wYkkGTMohU
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/23586.png" group-title="AR| IRAQ",AR| AL AHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=23586&extension=ts&play_token=AimDbQIYOO
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260881.png" group-title="AR| IRAQ",AR| AL NAEEM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260881&extension=ts&play_token=M4tJ5Ye1rr
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/886162.png" group-title="AR| IRAQ",AR| ALNAJAF ALASHRAF
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=886162&extension=ts&play_token=rouD7WNo2B
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/891281.png" group-title="AR| IRAQ",AR| ALMASAR ALOULA TV 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=891281&extension=ts&play_token=q3JU4RecyJ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/702445.png" group-title="AR| IRAQ",AR| AL RABIAA IRAQ FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=702445&extension=ts&play_token=Zj1w5imRvc
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1297841.png" group-title="AR| IRAQ",AR| AL AWLA IRAQ FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1297841&extension=ts&play_token=1TTAY433C2
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1297840.png" group-title="AR| IRAQ",AR| AL AWLA IRAQ HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1297840&extension=ts&play_token=1EJ8n0CGHC
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/6611.png" group-title="AR| IRAQ",AR| AL ANWAR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6611&extension=ts&play_token=RC3fGxhyn5
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/23576.png" group-title="AR| IRAQ",AR| AL AQILA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=23576&extension=ts&play_token=IFHtfJFOjD
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/6607.png" group-title="AR| IRAQ",AR| AL DIJLAH
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6607&extension=ts&play_token=t6tsapWeQ5
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/901822.png" group-title="AR| IRAQ",AR| DIJLA TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=901822&extension=ts&play_token=eGL1gWf1rS
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/23577.png" group-title="AR| IRAQ",AR| AL GHADEER
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=23577&extension=ts&play_token=7T3fHst8Ym
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7818.png" group-title="AR| IRAQ",AR| AL HURRA IRAQ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7818&extension=ts&play_token=JATLZ5Jqgm
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/23593.png" group-title="AR| IRAQ",AR| AL IMAN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=23593&extension=ts&play_token=T6UjSmvfOz
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7800.png" group-title="AR| IRAQ",AR| AL IRAQ HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7800&extension=ts&play_token=pYqfcltywc
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/23591.png" group-title="AR| IRAQ",AR| AL KAWTHAR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=23591&extension=ts&play_token=Fhbixv5Hgh
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7813.png" group-title="AR| IRAQ",AR| AL MAWSLEYA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7813&extension=ts&play_token=mTGjI5wmhu
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/8072.png" group-title="AR| IRAQ",AR| AL RAFIDAYN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=8072&extension=ts&play_token=6WGc8YqkWY
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7802.png" group-title="AR| IRAQ",AR| Al SUMARIA TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7802&extension=ts&play_token=lBDPr0z8Ot
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/911704.png" group-title="AR| IRAQ",AR| AL JANOUBIA IRAQ 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=911704&extension=ts&play_token=AvJaFQgWj4
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/896336.png" group-title="AR| IRAQ",AR| DIJLAH TV 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=896336&extension=ts&play_token=163s2UpX8G
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/84247.png" group-title="AR| IRAQ",AR| DAFRAH HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=84247&extension=ts&play_token=LS8tkjWj4B
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/266358.png" group-title="AR| IRAQ",AR| AL GHAD TV FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=266358&extension=ts&play_token=6B4gfzyc56
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260881.png" group-title="AR| IRAQ",AR| AL NAEEM
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260881&extension=ts&play_token=M4tJ5Ye1rr
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/944094.png" group-title="AR| IRAQ",AR| BABEL TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=944094&extension=ts&play_token=tPj1oeadiQ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/846811.png" group-title="AR| IRAQ",AR| HAWA BAGHDAD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=846811&extension=ts&play_token=4C2AY4sozR
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/23588.png" group-title="AR| IRAQ",AR| KARBALA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=23588&extension=ts&play_token=nUHN6PdVlJ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/IMAM-HUSSEIN-2.jpg" group-title="AR| IRAQ",AR| IMAM HUSSEIN 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=266356&extension=ts&play_token=hT34rldftR
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1297842.png" group-title="AR| IRAQ",AR| HUJA TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1297842&extension=ts&play_token=4iYiD7wSOj
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/266355.png" group-title="AR| IRAQ",AR| DUA CHANNEL TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=266355&extension=ts&play_token=t52TYLH1EW
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/266350.png" group-title="AR| IRAQ",AR| HOD HOD TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=266350&extension=ts&play_token=xMFbYvOEQa
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/442156.png" group-title="AR| IRAQ",AR| AL TAGHIER FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=442156&extension=ts&play_token=8ARM2OZlOE
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260896.png" group-title="AR| IRAQ",AR| ISHTAR TV HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260896&extension=ts&play_token=J4JnIqUQrm
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1808894.png" group-title="AR| IRAQ",AR| IRAQ AL HADATH
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1808894&extension=ts&play_token=3opelSEohB
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/442154.png" group-title="AR| IRAQ",AR| IRAQ FUTURE TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=442154&extension=ts&play_token=rNvmMc5apJ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/266350.png" group-title="AR| IRAQ",AR| HOD HOD TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=266350&extension=ts&play_token=xMFbYvOEQa
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AL-QAMAR.png" group-title="AR| IRAQ",AR| AL QAMAR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260883&extension=ts&play_token=PX2xLLccQ0
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260882.png" group-title="AR| IRAQ",AR| AL THAQALAYN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260882&extension=ts&play_token=GLbfJj3KTn
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260880.png" group-title="AR| IRAQ",AR| AL TURKMENIA TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260880&extension=ts&play_token=hZ7WN9IfzH
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260878.png" group-title="AR| IRAQ",AR| AL ANWAR 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260878&extension=ts&play_token=Vl5mZIxzHv
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/IMAM-ALI-TV.jpg" group-title="AR| IRAQ",AR| IMAM ALI TV HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260877&extension=ts&play_token=5do1mZwJYw
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/salamtv.jpg" group-title="AR| IRAQ",AR| SALAM TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260876&extension=ts&play_token=5aXxFyC5GA
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AL-AYAM-TV.png" group-title="AR| IRAQ",AR| AL AYAM TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260875&extension=ts&play_token=aPjFfAiha0
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260874.png" group-title="AR| IRAQ",AR| AL FORAT
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260874&extension=ts&play_token=tOzlWSoUwP
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260873.png" group-title="AR| IRAQ",AR| ALRASHEED
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260873&extension=ts&play_token=T5zBx59eCM
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260872.png" group-title="AR| IRAQ",AR| ALBAEENAH IRAQ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260872&extension=ts&play_token=tluvsLvKwr
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260871.png" group-title="AR| IRAQ",AR| DIJLAH TARAB
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260871&extension=ts&play_token=4qwoghmn2j
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260870.png" group-title="AR| IRAQ",AR| AFAQ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260870&extension=ts&play_token=d9M4ljcSJN
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260869.png" group-title="AR| IRAQ",AR| AL TAGHIR HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260869&extension=ts&play_token=5kMElHKoeD
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260867.png" group-title="AR| IRAQ",AR| AL SHAAER TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260867&extension=ts&play_token=olpDIg8l8C
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260866.png" group-title="AR| IRAQ",AR| IRAQIA SYRIA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260866&extension=ts&play_token=YBbT5GpECk
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260865.png" group-title="AR| IRAQ",AR| TURKMENELI HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260865&extension=ts&play_token=aU1bWE1L0i
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260864.png" group-title="AR| IRAQ",AR| AL MAHDI
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260864&extension=ts&play_token=QROxFmr6U6
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260863.png" group-title="AR| IRAQ",AR| AL ETEJAH HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260863&extension=ts&play_token=4245HywN6V
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260862.png" group-title="AR| IRAQ",AR| AL EBAA TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260862&extension=ts&play_token=6X3PKmdSHB
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260860.png" group-title="AR| IRAQ",AR| AL AWHAD TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260860&extension=ts&play_token=yWTyTzGbpi
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/IRAQ-MUSIC.png" group-title="AR| IRAQ",AR| IRAQ MUSIC 4K
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1858503&extension=ts&play_token=6OOI6j0Xvf
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/AFRICA/AL-REMAS-MUSIC.png" group-title="AR| IRAQ",AR| AL REMAS MUSIC HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1833209&extension=ts&play_token=2pZAkUcdID
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260861.png" group-title="AR| IRAQ",AR| AL TALEAA TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260861&extension=ts&play_token=lABF92xidv
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260859.png" group-title="AR| IRAQ",AR| AL HURA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260859&extension=ts&play_token=lZ3l233YwC
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/6545.png" group-title="AR| ISLAMIC",AR| AL MAAREF TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=6545&extension=ts&play_token=IN0iFs3yjy
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260857.png" group-title="AR| IRAQ",AR| ZAGROS TV HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260857&extension=ts&play_token=DkUxaPhk52
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1069437.png" group-title="AR| LEBANON",AR| AL SIRAT
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1069437&extension=ts&play_token=qDtZpQHJrd
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/260855.png" group-title="AR| IRAQ",AR| MARJYAT
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=260855&extension=ts&play_token=lyUhHv4nEu
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/267509.png" group-title="AR| IRAQ",AR| IFILM ARABIC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=267509&extension=ts&play_token=PteHwKyggf
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/268120.png" group-title="AR| IRAQ",AR| AL ANBAR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=268120&extension=ts&play_token=DNUymcG4G7
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/274154.png" group-title="AR| IRAQ",AR| SAOUT ALAQILA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=274154&extension=ts&play_token=SCCvqbWKOg
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/274153.png" group-title="AR| IRAQ",AR| AL BAGHDADIA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=274153&extension=ts&play_token=W2AFbSgooF
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/922107.png" group-title="AR| IRAQ",AR| ASIL TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=922107&extension=ts&play_token=qnTsRsf1MP
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/280532.png" group-title="AR| IRAQ",AR| ALNUJABA TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=280532&extension=ts&play_token=UEpGban0GQ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/280531.png" group-title="AR| IRAQ",AR| SAWT ALITRA TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=280531&extension=ts&play_token=UAKm6caZQx
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/441568.png" group-title="AR| IRAQ",AR| AL ESHRAQ TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=441568&extension=ts&play_token=FeLdibsj1B
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/441567.png" group-title="AR| IRAQ",AR| AL HURRA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=441567&extension=ts&play_token=Gai8AUjzp5
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/274153.png" group-title="AR| IRAQ",AR| AL BAGHDADIA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=274153&extension=ts&play_token=W2AFbSgooF
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/442782.png" group-title="AR| IRAQ",AR| Q TV CHANNEL
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=442782&extension=ts&play_token=eB3cWo6L9X
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/KARAMA-TV.png" group-title="AR| IRAQ",AR| KARAMA NEWS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=447034&extension=ts&play_token=R5U6iWQXGT
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/442781.png" group-title="AR| IRAQ",AR| WTV WATAN TV FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=442781&extension=ts&play_token=cGCOF8FhJ9
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/505550.png" group-title="AR| IRAQ",AR| AL FALLOJAH TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=505550&extension=ts&play_token=i5xqWZAtLx
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/530384.png" group-title="AR| IRAQ",AR| INEWS TV ARABIC HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=530384&extension=ts&play_token=142xl7pLwk
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/530383.png" group-title="AR| IRAQ",AR| ALKOMAIL CHANNEL
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=530383&extension=ts&play_token=K2qhk1v0yk
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/880185.png" group-title="AR| IRAQ",AR| AL MAWAKEB TV
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=880185&extension=ts&play_token=eyPW0WjdwQ
+#EXTINF:-1 group-title="AR| HBO",##### HBO #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275555&extension=ts&play_token=Mbi10liXOr
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1275554.png" group-title="AR| HBO",AR| HBO TOP TEN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275554&extension=ts&play_token=afakHtEXGL
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/HBO-MAX.png" group-title="AR| HBO",AR| HBO NOW MOVIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275553&extension=ts&play_token=FzUoJcEX82
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/HBO-MAX.png" group-title="AR| HBO",AR| HBO HISTORY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275551&extension=ts&play_token=rAncMQpBbJ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1275550.png" group-title="AR| HBO",AR| HBO CRIME
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275550&extension=ts&play_token=StnxWCygvN
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1275549.png" group-title="AR| HBO",AR| HBO MAX
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275549&extension=ts&play_token=hUYJCpcBtP
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1275548.png" group-title="AR| HBO",AR| HBO ARABIC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275548&extension=ts&play_token=Bd9TaBSUi6
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1275547.png" group-title="AR| HBO",AR| HBO ASIAN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275547&extension=ts&play_token=7Zgy4MLHBt
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/HBO-MAX.png" group-title="AR| HBO",AR| HBO BOLLYWOOD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275546&extension=ts&play_token=kJxfxlCoQc
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1275545.png" group-title="AR| HBO",AR| HBO ANIMATION
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275545&extension=ts&play_token=r2OosotqQW
+#EXTINF:-1 group-title="AR| BOX OFFICE FHD",##### BOX OFFICE #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421647&extension=ts&play_token=ZIuG3LKkKb
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/421646.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421646&extension=ts&play_token=JgjbTjubjS
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/421645.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421645&extension=ts&play_token=YIRBiYQyKu
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/421644.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 3 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421644&extension=ts&play_token=WCJGHF9XI9
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 4 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421643&extension=ts&play_token=ZuKpQOhcCx
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 5 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421642&extension=ts&play_token=ASJnWDhZWl
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 6 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421641&extension=ts&play_token=TgsXP8HQ3Z
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 7 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421640&extension=ts&play_token=flfTMurgFI
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 8 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421639&extension=ts&play_token=Iq56N71AaW
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 9 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421638&extension=ts&play_token=iDDYR0jVt4
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 10 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421637&extension=ts&play_token=pPBr6x7hKB
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 11 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421636&extension=ts&play_token=qtMd3S25LC
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/421635.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 12 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421635&extension=ts&play_token=SU4SuBbKYF
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 13 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421634&extension=ts&play_token=USB68UvVuW
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 14 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421633&extension=ts&play_token=SAcrmbU9Jx
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 15 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421632&extension=ts&play_token=SQZ38OCTkP
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 16 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421631&extension=ts&play_token=nfxTM5eQ8s
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 17 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421630&extension=ts&play_token=JjnKdRJCj5
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 18 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421629&extension=ts&play_token=jGUM4xC4Sn
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 19 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421628&extension=ts&play_token=SNv3pn2tfH
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 20 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421627&extension=ts&play_token=ChulqyAJVv
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 21 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421626&extension=ts&play_token=nMdo24kVcC
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 22 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421625&extension=ts&play_token=6bzOaVaWnW
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 23 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421624&extension=ts&play_token=vdXu1Q2re7
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 24 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421623&extension=ts&play_token=gLrmVKyySx
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 25 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421622&extension=ts&play_token=8PXvmUvzzj
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 26 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421621&extension=ts&play_token=IINinreoUJ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 27 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421620&extension=ts&play_token=yziK5UvdLq
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 28 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421619&extension=ts&play_token=xNuPAJJ1ip
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 29 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421618&extension=ts&play_token=fwzLHcmkxW
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 30 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421617&extension=ts&play_token=ndjSgIFtyZ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 31 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421616&extension=ts&play_token=q8bAEH9T9M
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 32 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421615&extension=ts&play_token=9m0LAAe1oJ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 33 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421614&extension=ts&play_token=8t3ZDIxt17
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 34 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421613&extension=ts&play_token=3B60lcOIeC
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 35 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421612&extension=ts&play_token=hRBXyneXwm
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 36 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421611&extension=ts&play_token=amybBkdq9s
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 37 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421610&extension=ts&play_token=D50lDu6sse
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 38 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421609&extension=ts&play_token=XityRt3mPg
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 39 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421608&extension=ts&play_token=gxIiEcz4Sj
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 40 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421607&extension=ts&play_token=B8urkOHkNv
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 41 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421606&extension=ts&play_token=HPD6Od17LE
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 42 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421605&extension=ts&play_token=6yP3AcDFtc
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 43 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421604&extension=ts&play_token=cYIQgqUciD
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 44 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421603&extension=ts&play_token=EBHXqtl9li
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 45 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421602&extension=ts&play_token=KI5aabQirQ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 46 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421601&extension=ts&play_token=5dpAq7IBuf
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 47 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421600&extension=ts&play_token=mBIYft2Rjy
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 48 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421599&extension=ts&play_token=5JzNg996Jw
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 49 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421598&extension=ts&play_token=DNuhuBDxAl
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 50 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421597&extension=ts&play_token=WTcfgOWEyr
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 51 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421596&extension=ts&play_token=WrgJPTSQfS
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 52 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421595&extension=ts&play_token=lMxxtv32LU
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 53 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421594&extension=ts&play_token=CmsFGMeyQX
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 54 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421593&extension=ts&play_token=OBgILnVbVe
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 55 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421592&extension=ts&play_token=H1RRZ5bNMv
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 56 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421591&extension=ts&play_token=f4rhxRS9Gs
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 57 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421590&extension=ts&play_token=IMih4hAU8s
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 58 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421589&extension=ts&play_token=XXzDhm77Km
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 59 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421588&extension=ts&play_token=0J8XXQnBgi
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 60 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421587&extension=ts&play_token=cGdMFVkWBD
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 61 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421586&extension=ts&play_token=XiBiLQk656
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 62 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421585&extension=ts&play_token=UBM9NjIakC
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 63 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421584&extension=ts&play_token=MIqH3GXOAv
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 64 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421583&extension=ts&play_token=jFKq8VtBXZ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 65 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421582&extension=ts&play_token=gnyY3DdxjY
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 66 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421581&extension=ts&play_token=ZIG5IHI8cm
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 67 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421580&extension=ts&play_token=9phQnbjv9G
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 68 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421579&extension=ts&play_token=MZKPYNSg63
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 69 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421578&extension=ts&play_token=rC6ztWPgmU
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/421577.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 70 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421577&extension=ts&play_token=s5LfVJvfZG
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 71 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421576&extension=ts&play_token=zhEnHyEe5k
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 72 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421575&extension=ts&play_token=3UJDTJaZhV
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 73 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421574&extension=ts&play_token=VjhE4xwmw7
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 74 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421573&extension=ts&play_token=yxsWZFMoo8
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 75 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421572&extension=ts&play_token=r3XwMD5Wxt
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 76 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421571&extension=ts&play_token=fnhxEV0N0v
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 77 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421570&extension=ts&play_token=7Tf04YSlLx
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 78 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421569&extension=ts&play_token=vrtqmGoYB0
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 79 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421568&extension=ts&play_token=z26cc4Ler9
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 80 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421567&extension=ts&play_token=Q0pUHDN6GX
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 81 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421566&extension=ts&play_token=Bp29L2MTSu
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 82 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421565&extension=ts&play_token=OSdW1bzE3G
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 83 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421564&extension=ts&play_token=bcaGdIX274
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 84 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421563&extension=ts&play_token=534HD7UBIx
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 85 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421562&extension=ts&play_token=ysvJgZ7BfK
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 86 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421561&extension=ts&play_token=ekKxQySo2z
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 87 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421560&extension=ts&play_token=xGQQya2fMO
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 88 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421559&extension=ts&play_token=3VoeVOP8qr
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 89 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421558&extension=ts&play_token=2IzyOlPlcE
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/421557.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 90 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421557&extension=ts&play_token=RPzD16MFGY
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 91 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421556&extension=ts&play_token=4GXXScceZU
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 92 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421555&extension=ts&play_token=fRXpEc6LLx
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 93 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421554&extension=ts&play_token=dUJJ1tVklu
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 94 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421553&extension=ts&play_token=BjcxGFcgze
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 95 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421552&extension=ts&play_token=Ma96g3hve6
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 96 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421551&extension=ts&play_token=PmVw5CENjO
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 97 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421550&extension=ts&play_token=hNo5vxVIUm
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 98 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421549&extension=ts&play_token=7GVeqr2oP6
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/73.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 99 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421548&extension=ts&play_token=cmT208S3il
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/421547.png" group-title="AR| BOX OFFICE FHD",AR| BOX OFFICE 100 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=421547&extension=ts&play_token=V8EZxUHCk0
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294788.png" group-title="AR| BEIN SPORTS HEVC",##### BEIN SPORTS HEVC #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294788&extension=ts&play_token=y1ZRvq9Rrk
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330433.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 1 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330433&extension=ts&play_token=GV3XW3HmWP
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330432.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 2 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330432&extension=ts&play_token=SYpqT71Q9K
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330431.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 3 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330431&extension=ts&play_token=Nxs4rr98A7
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330430.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 4 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330430&extension=ts&play_token=esmpEUgkLr
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330429.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 5 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330429&extension=ts&play_token=TQPhkOa6XF
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330428.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 6 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330428&extension=ts&play_token=epyW1Q7xv7
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330427.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 7 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330427&extension=ts&play_token=eVv1F4Nk5O
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330426.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 8 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330426&extension=ts&play_token=Axx5TpUXWw
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330425.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 9 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330425&extension=ts&play_token=GwTb8ScvAB
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330424.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 1 XTRA HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330424&extension=ts&play_token=ygaAqQckS4
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330423.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 2 XTRA HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330423&extension=ts&play_token=swgoj2mplS
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330422.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 3 XTRA HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330422&extension=ts&play_token=hpgd1VUsnS
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330421.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 1 ENGLISH HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330421&extension=ts&play_token=MJy0BxcRar
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330420.png" group-title="AR| BEIN SPORTS HEVC",AR| BEIN SPORTS 2 ENGLISH HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330420&extension=ts&play_token=NAQ4Lq22Mo
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294822.png" group-title="AR| BEIN SPORTS HD",##### BEIN SPORTS HD #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294822&extension=ts&play_token=BWQ0NLfqYm
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/EUROPE/STC-PPV.png" group-title="AR| BEIN SPORTS HD",AR| STC PPV [LIVE-EVENTS]
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1356796&extension=ts&play_token=t9uhLGi5Xy
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/TOD.png" group-title="AR| BEIN SPORTS HD",AR| TOD 360 HD ( EVENT ONLY )
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1347223&extension=ts&play_token=3NMihDVu0T
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330434.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS NEWS HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330434&extension=ts&play_token=igqBCyTEkW
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330435.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS GLOBAL HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330435&extension=ts&play_token=UhjrYHN304
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330437.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330437&extension=ts&play_token=186AWYTxJt
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330438.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330438&extension=ts&play_token=Ti1SASjWjX
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330439.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 3 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330439&extension=ts&play_token=qWn7vFkTZI
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330440.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 4 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330440&extension=ts&play_token=e232tNoSG9
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330441.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 5 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330441&extension=ts&play_token=shccHju9UW
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330442.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 6 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330442&extension=ts&play_token=kjVKLHUoxm
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330443.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 7 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330443&extension=ts&play_token=1tLQ1eXJDC
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330444.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 8 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330444&extension=ts&play_token=p3aCbjoxmx
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330445.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 9 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330445&extension=ts&play_token=6ckpXsUxap
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330446.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 1 XTRA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330446&extension=ts&play_token=wwNkSXvIYU
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330447.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 2 XTRA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330447&extension=ts&play_token=jwmYQYMxTz
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330448.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 3 XTRA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330448&extension=ts&play_token=adAdypoqW0
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1777675.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 4 XTRA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1777675&extension=ts&play_token=hGjqF4GA7G
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1777674.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 5 XTRA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1777674&extension=ts&play_token=6GDhqpxJNw
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1777673.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 6 XTRA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1777673&extension=ts&play_token=2p7C8IRwcj
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1777672.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 7 XTRA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1777672&extension=ts&play_token=aTHYdtuOCS
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1777671.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 8 XTRA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1777671&extension=ts&play_token=zdgMEk6i3f
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1777670.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 9 XTRA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1777670&extension=ts&play_token=joKiotDEWU
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330449.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 1 ENGLISH HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330449&extension=ts&play_token=WUjk8JS09l
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330450.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 2 ENGLISH HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330450&extension=ts&play_token=1vdIDtdqCP
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330451.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 1 FRANCE HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330451&extension=ts&play_token=c0bDD7XOkE
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330452.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 2 FRANCE HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330452&extension=ts&play_token=59AJWO2mN1
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330453.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS 3 FRANCE HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330453&extension=ts&play_token=OP0FyRPGip
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330454.png" group-title="AR| BEIN SPORTS HD",AR| BEIN SPORTS NBA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330454&extension=ts&play_token=jrIHN8fJFg
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1411374.png" group-title="AR| BEIN SPORTS G ᵁᴴᴰ",BEIN SPORTS1 Gᵁᴴᴰ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1411374&extension=ts&play_token=739516MFRT
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1411373.png" group-title="AR| BEIN SPORTS G ᵁᴴᴰ",BEIN SPORTS2 Gᵁᴴᴰ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1411373&extension=ts&play_token=z2jG35nwpW
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1411372.png" group-title="AR| BEIN SPORTS G ᵁᴴᴰ",BEIN SPORTS3 Gᵁᴴᴰ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1411372&extension=ts&play_token=Uh8OcCU3RR
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1411371.png" group-title="AR| BEIN SPORTS G ᵁᴴᴰ",BEIN SPORTS4 Gᵁᴴᴰ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1411371&extension=ts&play_token=s52GrEdnDH
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1411370.png" group-title="AR| BEIN SPORTS G ᵁᴴᴰ",BEIN SPORTS5 Gᵁᴴᴰ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1411370&extension=ts&play_token=OFgEoYb5OY
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1411369.png" group-title="AR| BEIN SPORTS G ᵁᴴᴰ",BEIN SPORTS6 Gᵁᴴᴰ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1411369&extension=ts&play_token=FvV7MNzJmA
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1411368.png" group-title="AR| BEIN SPORTS G ᵁᴴᴰ",BEIN SPORTS7 Gᵁᴴᴰ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1411368&extension=ts&play_token=XxqOcNxjyE
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1411367.png" group-title="AR| BEIN SPORTS G ᵁᴴᴰ",BEIN SPORTS8 Gᵁᴴᴰ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1411367&extension=ts&play_token=MAht7srAEq
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1411366.png" group-title="AR| BEIN SPORTS G ᵁᴴᴰ",BEIN SPORTS9 Gᵁᴴᴰ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1411366&extension=ts&play_token=7kXj5ZhW06
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294774.png" group-title="AR| BEIN SPORTS FHD",##### BEIN SPORTS FHD #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294774&extension=ts&play_token=WNeZeA9yic
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1764953.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 4K/UHD [EVENT]
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1764953&extension=ts&play_token=OEAjw4DCCp
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/TOD.png" group-title="AR| BEIN SPORTS FHD",AR| TOD 360 ULTRA 4K ( EVENT ONLY )
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1347222&extension=ts&play_token=k1DUfYcePA
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294773.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS NEWS FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294773&extension=ts&play_token=7dPS6es8YF
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294772.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS GLOBAL FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294772&extension=ts&play_token=fimWyMHiUd
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294764.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294764&extension=ts&play_token=ptQo5MTRf7
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294763.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294763&extension=ts&play_token=tiMtERakgh
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294762.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 3 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294762&extension=ts&play_token=mjHyvD8IVG
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294761.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 4 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294761&extension=ts&play_token=DovnziTio4
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294760.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 5 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294760&extension=ts&play_token=LAPzam9Rnf
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294759.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 6 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294759&extension=ts&play_token=1aGvQYjn3R
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294758.png" group-title="AR| BEIN SPORTS FHD",AR|  BEIN  SPORTS 7 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294758&extension=ts&play_token=9j2pq3zxuc
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330412.png" group-title="AR| BEIN SPORTS FHD",AR|  BEIN  SPORTS 8 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330412&extension=ts&play_token=ypXWD7xuzb
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330413.png" group-title="AR| BEIN SPORTS FHD",AR|  BEIN  SPORTS 9 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330413&extension=ts&play_token=Lkxu8oKxUz
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294895.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 1 XSTRA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294895&extension=ts&play_token=aWZg8hwgWf
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1294894.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 2 XSTRA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1294894&extension=ts&play_token=uSQFtsoICM
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330411.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 3 XSTRA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330411&extension=ts&play_token=d2444NGBWs
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330419.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 1 ENGLISH FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330419&extension=ts&play_token=nYyWFlEtNL
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330418.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 2 ENGLISH FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330418&extension=ts&play_token=N6jdZQXrxP
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330417.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 1 FRANCE FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330417&extension=ts&play_token=Yp1QRTvyzs
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330416.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 2 FRANCE FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330416&extension=ts&play_token=LTsKwX869m
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330415.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS 3 FRANCE FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330415&extension=ts&play_token=5uQ9bOmfiH
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/bein/1330414.png" group-title="AR| BEIN SPORTS FHD",AR| BEIN SPORTS NBA FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1330414&extension=ts&play_token=aaRfHcCSmb
+#EXTINF:-1 group-title="AR| BEIN ONDEMAND",##### BEIN OD #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671293&extension=ts&play_token=LSnj4LNQBZ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/EUROPE/BEIN-BOX-OFFICE.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 2023 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1426393&extension=ts&play_token=5xCqmt96OU
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/EUROPE/BEIN-BOX-OFFICE.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 2023 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1426420&extension=ts&play_token=jFvf2UMCrt
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/EUROPE/BEIN-BOX-OFFICE.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 2023 3 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1426425&extension=ts&play_token=TdM4qtgl44
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/EUROPE/BEIN-BOX-OFFICE.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 2023 4 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1427945&extension=ts&play_token=rDYu5LB8KU
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1010765.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD MOVIES 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1010765&extension=ts&play_token=kvUgon2y56
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1010764.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD MOVIES 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1010764&extension=ts&play_token=0PUxoxy48s
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1010763.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD MOVIES 3 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1010763&extension=ts&play_token=KshQwoOgTV
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1010762.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD MOVIES  4 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1010762&extension=ts&play_token=tI2cBg27mj
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/671288.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 5 MOVIES FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671288&extension=ts&play_token=sR6EmxNnxv
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/671287.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 6 MOVIES FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671287&extension=ts&play_token=pP0DE90P3q
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/108.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 7 MOVIES FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671286&extension=ts&play_token=Y9xzAML83N
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/671285.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 8 MOVIES FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671285&extension=ts&play_token=GmABQqdM3s
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/108.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 9 MOVIES FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671292&extension=ts&play_token=nVL5ZhDVQk
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/108.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 10 MOVIES FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671291&extension=ts&play_token=sEXF77jPnt
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/108.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 11 MOVIES FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671290&extension=ts&play_token=JX66IbsXGa
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/108.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 12 MOVIES FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671289&extension=ts&play_token=V3fiJLkZNL
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/671284.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 1 KIDS FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671284&extension=ts&play_token=OpeDqhyODm
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/671283.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 2 KIDS FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671283&extension=ts&play_token=7jNMNEsBQ3
+#EXTINF:-1 tvg-logo="http://103.176.90.118/stalker_portal/misc/logos/320/108.png" group-title="AR| BEIN ONDEMAND",AR| BEIN OD 3 KIDS FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671282&extension=ts&play_token=FlefD3QhsN
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/671276.png" group-title="AR| BEIN ONDEMAND",AR| BEIN BOX OFFICE 1 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671276&extension=ts&play_token=NRvxcIzVrN
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/671275.png" group-title="AR| BEIN ONDEMAND",AR| BEIN BOX OFFICE 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671275&extension=ts&play_token=SB6UBjk3AK
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/671273.png" group-title="AR| BEIN ONDEMAND",AR| BEIN BOX OFFICE 2 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671273&extension=ts&play_token=6OIDQ969i8
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/671272.png" group-title="AR| BEIN ONDEMAND",AR| BEIN BOX OFFICE 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=671272&extension=ts&play_token=odHBSE64fO
+#EXTINF:-1 group-title="AR| BEIN ENTERTAINMENT",##### BEIN ENTERTAINMANT #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141584&extension=ts&play_token=5WHqsafcx5
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141583.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN PREMIERE 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141583&extension=ts&play_token=rXwe0sxHRp
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1356721.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN MOVIES 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1356721&extension=ts&play_token=zQqTKnDcgu
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1356720.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN MOVIES 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1356720&extension=ts&play_token=T9WHl1OWfl
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1356719.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN MOVIES 3 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1356719&extension=ts&play_token=lnJtBBzCUY
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1356718.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN MOVIES 4 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1356718&extension=ts&play_token=5PDBAKYV7J
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141582.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN ACTION 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141582&extension=ts&play_token=Da8RwJVQqk
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/BEIN-MOVIES-3-DRAMA.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN DRAMA 3 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141581&extension=ts&play_token=g558WK8Btz
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/BEIN-MOVIES-4-FAMILY.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN FAMILY 4 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141580&extension=ts&play_token=R6echGyeLn
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141579.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN SERIES 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141579&extension=ts&play_token=ptqjSAwpFE
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141578.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN SERIES 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141578&extension=ts&play_token=0YdADq28aK
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/BEIN-DRAMA-1.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN DRAMA HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141577&extension=ts&play_token=xJH31xv56Q
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141575.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN GOURMET HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141575&extension=ts&play_token=4qIvcN6LVj
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141574.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN FATAFEET
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141574&extension=ts&play_token=3BGGcAIuDR
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1356723.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN FOX HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1356723&extension=ts&play_token=2qbP6g0NH4
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141571.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN FOX MOVIES HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141571&extension=ts&play_token=oqg3qN7Ozz
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141570.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN FOX ACTION HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141570&extension=ts&play_token=O7KepjgcHj
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141568.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN STAR WORLD HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141568&extension=ts&play_token=C8LB7EWU85
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1356722.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN STAR MOVIES HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1356722&extension=ts&play_token=MWE4oU7CD0
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/BEIN-ANIMAL-PLANET.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN ANIMAL PLANET HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1356726&extension=ts&play_token=GW4yAK0jr7
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141567.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN BBC EARTH HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141567&extension=ts&play_token=C3j0GeacgW
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141564.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN NATIONAL GEO HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141564&extension=ts&play_token=L16ADx72z1
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141563.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN NATIONAL GEO WILD HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141563&extension=ts&play_token=IZOs8jvQmZ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1356725.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN TRAVEL HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1356725&extension=ts&play_token=dN2aCOZANV
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/BEIN-FOOD-NETWORK.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN FOOD NETWORK HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1356724&extension=ts&play_token=wR2NDpWcKG
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141561.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN HGTV HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141561&extension=ts&play_token=t83Cs914lp
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141560.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN BABY TV  HD AR AUDIO
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141560&extension=ts&play_token=9BHY4SXRR0
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141559.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN JEEM KIDS HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141559&extension=ts&play_token=1E1Xtg7rzJ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141558.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN BARAEM KIDS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141558&extension=ts&play_token=ObTud6tZ96
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141555.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN BOOMERANG HD AR AUDIO
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141555&extension=ts&play_token=YLBtIiCgNk
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1141553.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN CARTOON NETWORK HD AR AUDIO
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141553&extension=ts&play_token=1cGFfgTzD3
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/BEIN-DISCOVERY-FAMILY.png" group-title="AR| BEIN ENTERTAINMENT",AR| BEIN DISCOVERY FAMILY HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1141562&extension=ts&play_token=Mx7LVjeUrE
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",### ARABIC 24/7 4K UHD 3840P ###
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890101&extension=ts&play_token=B2Y05g7dYO
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| MOVIES 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890100&extension=ts&play_token=cFQf2IeXPm
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| نعمة الأفوكاتو
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890099&extension=ts&play_token=5fK4wnSlHO
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| دكة العبيد
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890098&extension=ts&play_token=0kVmnOzKVK
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| بنات العم
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890097&extension=ts&play_token=8WoFT6jGJb
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| عودة خالتي
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890096&extension=ts&play_token=MqsAziAzV1
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| العربجي 1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890095&extension=ts&play_token=5WED63PrLl
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| الأجهر
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890094&extension=ts&play_token=tS5Wh0bGSN
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| ع أمل
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890093&extension=ts&play_token=VWdSexTHQH
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| أفلام كلاسيك 1
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890092&extension=ts&play_token=K49Y9B7vHM
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| فنطاس
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890091&extension=ts&play_token=xNmvRRKleq
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| وأخيرا
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890090&extension=ts&play_token=P0VUegNDs0
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| كشف مستعجل
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890089&extension=ts&play_token=BgYQaaLOfi
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| زقاق الجن
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890088&extension=ts&play_token=uRDGnPxgzK
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| جعفر العمدة
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890087&extension=ts&play_token=n4KnAgGcUF
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| ضرب نار
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890086&extension=ts&play_token=achSB9TMos
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| ليل أم البنات
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890085&extension=ts&play_token=wpMFIqpXhl
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| علاقة مشروعة
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890084&extension=ts&play_token=zR9LYQVcdq
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| بابا المجال
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890083&extension=ts&play_token=oQ7XdXK2DX
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/arabic/4K.png" group-title="AR| ARABIC 24/7 4K UHD 3840P",AR-4K| حرب
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1890082&extension=ts&play_token=HPMzjvpzLQ
+#EXTINF:-1 group-title="AR| AMAZON PRIME",##### AMAZON PRIME #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275544&extension=ts&play_token=InnG2wSyom
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON ACTION
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275543&extension=ts&play_token=68PuM3WiA2
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON CRIME
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275542&extension=ts&play_token=Bq6xq3SaND
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON MYSTERY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275541&extension=ts&play_token=8PkZhlgmeX
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON DRAMA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275540&extension=ts&play_token=eOYuCBqAIl
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON COMEDY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275539&extension=ts&play_token=smz5klFX50
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON WAR
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275538&extension=ts&play_token=72PgGD0xbi
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON FAMILY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275537&extension=ts&play_token=p7RZtQNBsL
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON MIXTA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275536&extension=ts&play_token=S922GJk3SZ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON DIRECTO
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275535&extension=ts&play_token=baqQiiAmSd
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON DOCUMENTARY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275533&extension=ts&play_token=FAgvMUbAEH
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON ARABI +
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275532&extension=ts&play_token=VviZwRHiZx
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON ARABI +2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275531&extension=ts&play_token=VCs5Sq7KlZ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON COMIC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275530&extension=ts&play_token=5rnI8xUIUc
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/PRIME-VIDEO.png" group-title="AR| AMAZON PRIME",AR| AMAZON KIDS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1275529&extension=ts&play_token=YBvNPtYM5B
+#EXTINF:-1 group-title="AR| ALKASS",##### SPORT #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591605&extension=ts&play_token=nUEP7g1lbn
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/591593.png" group-title="AR| ALKASS",AR| AL KASS 1 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591593&extension=ts&play_token=ajqsWjAt9Y
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/591592.png" group-title="AR| ALKASS",AR| AL KASS 1 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591592&extension=ts&play_token=yod4jR1qX8
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/591591.png" group-title="AR| ALKASS",AR| AL KASS 2 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591591&extension=ts&play_token=NBeA8QBvYg
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/591590.png" group-title="AR| ALKASS",AR| AL KASS 2 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591590&extension=ts&play_token=ThilPqg9DU
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/787905.png" group-title="AR| ALKASS",AR| AL KASS 3 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=787905&extension=ts&play_token=tmG2Z7Cgez
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/787903.png" group-title="AR| ALKASS",AR| AL KASS 3 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=787903&extension=ts&play_token=8hAHYKqzDE
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/ALKASS-4-HD.jpg" group-title="AR| ALKASS",AR| AL KASS 4 HEVC
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591588&extension=ts&play_token=jPMFfebnhH
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/ALKASS-4-HD.jpg" group-title="AR| ALKASS",AR| AL KASS 4 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591589&extension=ts&play_token=cjxWrmiFUf
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/ALKASS-5.jpg" group-title="AR| ALKASS",AR| AL KASS 5 HD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=591587&extension=ts&play_token=LaNMAFdTCl
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/ASIA/AL-KASS-SPORT-1.png" group-title="AR| ALKASS",AR| AL KASS 6 FHD
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=787906&extension=ts&play_token=RWMavKf3PJ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1186269.png" group-title="AR| ALKASS",AR| AL KASS 9 HD (LIVE EVENT ONLY)
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1186269&extension=ts&play_token=rmK8jEwgp1
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1797088.png" group-title="AR| ALKASS",AR| AL KASS 7 HD (LIVE EVENT ONLY)
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1797088&extension=ts&play_token=FI90gjPqbB
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1797087.png" group-title="AR| ALKASS",AR| AL KASS 8 HD (LIVE EVENT ONLY)
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1797087&extension=ts&play_token=g6P2aSAEt3
+#EXTINF:-1 group-title="AR| AL-MAJD GROUP",##### AL-MAJD GROUP #####
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695052&extension=ts&play_token=JbVyG1gd4G
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695051.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD SPACE
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695051&extension=ts&play_token=BQ9KclFiht
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/7799.png" group-title="AR| ISLAMIC",AR| AL MAJD QURAN
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=7799&extension=ts&play_token=D8ryd5F4P0
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695048.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD EDU
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695048&extension=ts&play_token=Ld6R2rMLDQ
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695047.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD DAL
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695047&extension=ts&play_token=Jwx6NwoSRf
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695046.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD TABEEYA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695046&extension=ts&play_token=EKMCZgVQyW
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695045.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD BASMA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695045&extension=ts&play_token=MmTffhXkRR
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695044.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD MASSA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695044&extension=ts&play_token=K9BzzOgmlq
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695043.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD TAGHRED
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695043&extension=ts&play_token=BOd3rEiE9J
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695042.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD DOCUMENTARY
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695042&extension=ts&play_token=E1adQEfxwo
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695041.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD RAWDA
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695041&extension=ts&play_token=8rUqjYkS6N
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695040.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD NEWS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695040&extension=ts&play_token=jTU5lVaUl9
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/695039.png" group-title="AR| AL-MAJD GROUP",AR| AL MAJD KIDS
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=695039&extension=ts&play_token=WW8MhBU6OQ
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ADEL-EMAM.png" group-title="AR| ACTORS 4K",AR| ADEL EMAM MOVIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387805&extension=ts&play_token=i8PFdTQv1S
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/ADEL-EMAM.png" group-title="AR| ACTORS 4K",AR| ADEL EMAM MOVIES 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387806&extension=ts&play_token=Lf6gAnUFWl
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/AHMED-EL-SAKKA.png" group-title="AR| ACTORS 4K",AR| AHMED EL SAKKA MOVIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387810&extension=ts&play_token=IOF27w40Xe
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/AHMED-HELMY.png" group-title="AR| ACTORS 4K",AR| AHMED HELMY MOVIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387809&extension=ts&play_token=iDRGdeMjE9
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/AHMED-ZAKI.png" group-title="AR| ACTORS 4K",AR| AHMED ZAKI MOVIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387807&extension=ts&play_token=913ZBoTnXq
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/AHMED-ZAKI.png" group-title="AR| ACTORS 4K",AR| AHMED ZAKI MOVIES 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387808&extension=ts&play_token=E5JjOfK9Rx
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387803.png" group-title="AR| ACTORS 4K",AR| TOM CRUISE MOVIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387803&extension=ts&play_token=5t2JMpxtTc
+#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/1387804.png" group-title="AR| ACTORS 4K",AR| TOM CRUISE MOVIES 2
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387804&extension=ts&play_token=pJ6yLRqfMO
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/TOM-HANKS.png" group-title="AR| ACTORS 4K",AR| TOM HANKS MOVIES
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387801&extension=ts&play_token=Dzm2n3Yi55
+#EXTINF:-1 tvg-logo="http://103.176.90.118/picons/logos/AFRICA/TOM-HANKS.png" group-title="AR| ACTORS 4K",AR| TOM HANKS MOVIES+
+http://exclusifott.pro:80/play/live.php?mac=00:1A:79:07:3B:DF&stream=1387802&extension=ts&play_token=2IufcpcOso
